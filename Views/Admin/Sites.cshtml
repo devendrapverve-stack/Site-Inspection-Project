@@ -1,0 +1,96 @@
+﻿@model IEnumerable<SiteInspectionManagement11.Models.Site>
+
+@{
+    ViewData["Title"] = "Site Management";
+}
+@if (TempData["SuccessMessageSite"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show mt-3" role="alert">
+        @TempData["SuccessMessageSite"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+@if (TempData["DeleteSiteSuccess"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show mt-3" role="alert">
+        @TempData["DeleteSiteSuccess"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+<div class="d-flex justify-content-between align-items-center mt-3 mb-4">
+    <h2 class="mb-0 text-primary">
+        <i class="bi bi-building"></i> Site List
+    </h2>
+    <a asp-controller="Admin" asp-action="CreateSite" class="btn btn-success">
+        <i class="bi bi-plus-circle"></i> Add Site
+    </a>
+</div>
+
+<table class="table table-bordered table-striped w-100">
+    <!-- 100% width -->
+    <thead class="table-dark">
+        <tr>
+            <!----<th>SiteId</th>------->
+            <th>Site Name</th>                              <!----<th>ClientId</th>------->
+             @*<th>Client Name</th>
+            <th>PhoneNo.(Client)</th> 
+            <th>Inspector Name</th>
+            <th>PhoneNo.(Inspector)</th>*@
+            <th>Location</th>
+            <th>Description</th>
+            <th>Start Date</th>
+            <th>End Date</th>
+            <th>Image</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var site in Model)
+        {
+            <tr>
+                <td>@site.Name</td>
+                @*<td>@site.Client?.FirstName</td>      <!------Show Client's Name----->
+                 <td>@site.Client?.Phone</td> 
+                 <td>@site.Inspector?.FirstName</td>     <!-- Show inspector's name----->
+                 <td>@site.Inspector?.Phone</td>*@
+                <td>@site.Location</td>
+                <td>@site.Description</td> 
+                <td>@site.StartDate</td>
+                <td>@site.EndDate</td>
+                <td>
+                    @if (!string.IsNullOrEmpty(site.ImagePath))
+                    {
+                        <img src="@site.ImagePath" alt="Site Image" style="max-width: 100px;" />
+                    }
+                    else
+                    {
+                        <span class="text-muted">No image</span>
+                    }
+                </td>             
+                <td>
+                    <!-- Edit Button -->
+                    <a asp-controller="Admin" asp-action="EditSite" asp-route-id="@site.Id"
+                       class="btn btn-warning btn-sm text-center" style="min-width: 100px;">
+                        <i class="bi bi-pencil-square"></i> Edit
+                    </a>
+
+
+                    <!-- Download Button -->
+                    <a asp-controller="Admin" asp-action="DownloadSite" asp-route-id="@site.Id"
+                       class="btn btn-info btn-sm text-center" style="min-width: 100px;">
+                        <i class="bi bi-download"></i> Download
+                    </a>
+
+                    <!-- Delete Button -->
+                    <form asp-action="DeleteSite" method="post" class="d-inline"
+                          onsubmit="return confirm('Are you sure you want to delete this Site?');">
+                        <input type="hidden" name="id" value="@site.Id" />
+                        <button type="submit" class="btn btn-danger btn-sm text-center" style="min-width: 100px;">
+                            <i class="bi bi-trash"></i> Delete
+                        </button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

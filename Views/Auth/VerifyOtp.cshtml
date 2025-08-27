@@ -1,0 +1,165 @@
+﻿@{
+    ViewData["Title"] = "Verify OTP";
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] | SiteInsight Pro</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+                        url('https://images.unsplash.com/photo-1605152276897-4f618f831968?ixlib=rb-4.1.0&auto=format&fit=crop&w=1950&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .auth-container {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+            max-width: 420px;
+            width: 100%;
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+        h2 {
+            text-align: center;
+            color: #3498db;
+            margin-bottom: 1rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        label {
+            font-weight: 600;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 0.75rem;
+            border: none;
+            border-radius: 8px;
+            background-color: #3498db;
+            color: white;
+            font-weight: bold;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #2980b9;
+        }
+
+        .resend-btn {
+            background: none;
+            border: none;
+            color: #3498db;
+            font-size: 0.95rem;
+            margin-top: 0.75rem;
+            cursor: pointer;
+            text-decoration: underline;
+        }
+
+        .resend-btn:disabled {
+            color: gray;
+            cursor: not-allowed;
+            text-decoration: none;
+        }
+
+        .alert {
+            background-color: #f8d7da;
+            color: #721c24;
+            padding: 0.75rem;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+        }
+
+        .timer {
+            text-align: center;
+            font-size: 0.95rem;
+            margin-top: 0.5rem;
+            color: #888;
+        }
+
+        @@keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="auth-container">
+        <h2>Email Verification</h2>
+
+        @if (ViewBag.Error != null)
+        {
+            <div class="alert">@ViewBag.Error</div>
+        }
+
+        <form method="post" asp-action="VerifyOtp">
+            <div class="form-group">
+                <label for="otp">Enter OTP</label>
+                <input type="text" id="otp" name="otp" maxlength="6" required placeholder="e.g. 123456" />
+            </div>
+
+            <button type="submit" class="btn">Verify OTP</button>
+        </form>
+
+        <form method="post" asp-action="ResendOtp">
+            <div class="text-center">
+                <button type="submit" id="resendBtn" class="resend-btn" disabled>Resend OTP</button>
+                <div class="timer" id="timer">Resend available in 60s</div>
+            </div>
+        </form>
+    </div>
+
+    <script>
+        let countdown = 60;
+        const timerElement = document.getElementById('timer');
+        const resendButton = document.getElementById('resendBtn');
+
+        const timerInterval = setInterval(() => {
+            countdown--;
+            timerElement.textContent = `Resend available in ${countdown}s`;
+
+            if (countdown <= 0) {
+                clearInterval(timerInterval);
+                resendButton.disabled = false;
+                timerElement.textContent = "Didn't get the code?";
+            }
+        }, 1000);
+    </script>
+</body>
+</html>

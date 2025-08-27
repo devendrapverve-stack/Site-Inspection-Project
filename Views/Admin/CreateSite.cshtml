@@ -1,0 +1,103 @@
+﻿@model SiteInspectionManagement11.Models.Site
+
+@{
+    ViewData["Title"] = "Add New Site";
+}
+
+@if (TempData["ErrorMessage"] != null)
+{
+    <div class="alert alert-danger alert-dismissible fade show" role="alert">
+        @TempData["ErrorMessage"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+@if (TempData["SuccessMessageSite"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show" role="alert">
+        @TempData["SuccessMessageSite"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+<div class="container-fluid mt-4 px-3 px-md-5">
+    <div class="row justify-content-center">
+        <div class="col-12 col-md-10 col-lg-8 bg-light rounded shadow-sm p-4">
+            <h2 class="mb-4 text-primary">
+                <i class="bi bi-building-add"></i> Add New Site
+            </h2>
+
+            <form asp-controller="Admin" asp-action="CreateSite" method="post" enctype="multipart/form-data" class="needs-validation" novalidate>
+                <div class="mb-3">
+                    <label asp-for="Name" class="form-label fw-semibold"></label>
+                    <input asp-for="Name" class="form-control" placeholder="Enter site name" />
+                    <span asp-validation-for="Name" class="text-danger small"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Location" class="form-label fw-semibold"></label>
+                    <input asp-for="Location" class="form-control" placeholder="Enter site location" />
+                    <span asp-validation-for="Location" class="text-danger small"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Description" class="form-label fw-semibold"></label>
+                    <textarea asp-for="Description" class="form-control" rows="4" placeholder="Add a short description of the site" ></textarea>
+                    <span asp-validation-for="Description" class="text-danger small"></span>
+                </div>
+
+                  @*<div class="mb-3">
+                    <label asp-for="InspectorId" class="form-label fw-semibold">Inspector</label>
+                    <select asp-for="InspectorId" asp-items="ViewBag.Inspectors" class="form-select">
+                        <option value="">-- Select Inspector --</option>
+                    </select>
+                    <span asp-validation-for="InspectorId" class="text-danger small"></span>
+                  </div>
+
+             <div class="mb-3">
+                    <label asp-for="ClientId" class="form-label fw-semibold">Client</label>
+                    <select asp-for="ClientId" asp-items="ViewBag.Clients" class="form-select">
+                        <option value="">-- Select Client --</option>
+                    </select>
+                    <span asp-validation-for="ClientId" class="text-danger small"></span>
+                  </div>*@
+
+                <!------------Image Upload----------------->
+                <div class="mb-3">
+                    <label asp-for="ImageFile" class="form-label fw-semibold">Upload Site Image</label>
+                    <input asp-for="ImageFile" type="file" class="form-control" />
+                    <span asp-validation-for="ImageFile" class="text-danger small"></span>
+                </div>
+
+                <!---------------------------Start Date Column------------------------->
+
+                   <div class="mb-3">
+                    <label asp-for="StartDate" class="form-label fw-semibold">Start Date</label>
+                    <input asp-for="StartDate" class="form-control" type="date" value="@DateTime.Now.ToString("yyyy-MM-dd")" />
+                    <span asp-validation-for="StartDate" class="text-danger small"></span>
+                    </div>
+
+                <div class="mb-3">
+                    <label asp-for="EndDate" class="form-label fw-semibold">End Date</label>
+                    <input asp-for="EndDate" class="form-control" type="date" />
+                    <span asp-validation-for="EndDate" class="text-danger small"></span>
+                </div>
+
+                <!-----------------------------End Date Column--------------------------------------->
+
+                <div class="d-flex flex-column flex-md-row justify-content-between mt-4 gap-2">
+                    <a asp-action="Sites" class="btn btn-outline-secondary">
+                        <i class="bi bi-arrow-left-circle"></i> Back to List
+                    </a>          
+
+                    <button type="submit" class="btn btn-success">
+                        <i class="bi bi-plus-circle-fill"></i> Add Site
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

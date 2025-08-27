@@ -1,0 +1,132 @@
+﻿@model SiteInspectionManagement11.Models.User
+
+@{
+    ViewData["Title"] = "Edit Client";
+}
+
+<div class="container mt-5 p-4 bg-light rounded shadow-sm">
+    <h2 class="mb-4 text-primary text-center">
+        <i class="bi bi-pencil-square"></i> Edit Client Information
+    </h2>
+
+    <form asp-action="EditClient" method="post" enctype="multipart/form-data"  class="needs-validation" novalidate>
+        <input type="hidden" asp-for="Id" />
+
+        <div class="row g-4">
+            <!-- First Name -->
+            <div class="col-md-6">
+                <label asp-for="FirstName" class="form-label fw-semibold">First Name</label>
+                <div class="input-group">
+                    <span class="input-group-text"><i class="bi bi-person-fill"></i></span>
+                    <input asp-for="FirstName" class="form-control" placeholder="Enter first name" />
+                </div>
+                <span asp-validation-for="FirstName" class="text-danger small"></span>
+            </div>
+            </div>
+
+            <!-- Last Name -->
+            <div class="col-md-6">
+                <label asp-for="LastName" class="form-label fw-semibold">Last Name</label>
+                <div class="input-group">
+                    <span class="input-group-text"><i class="bi bi-person-fill"></i></span>
+                    <input asp-for="LastName" class="form-control" placeholder="Enter last name" />
+                </div>
+                <span asp-validation-for="LastName" class="text-danger small"></span>
+            </div>
+
+            <!-- Address -->
+            <div class="col-md-6">
+                <label asp-for="Address" class="form-label fw-semibold">Address</label>
+                <div class="input-group">
+                    <span class="input-group-text"><i class="bi bi-geo-alt-fill"></i></span>
+                    <input asp-for="Address" class="form-control" placeholder="Enter your address" />
+                </div>
+                <span asp-validation-for="Address" class="text-danger small"></span>
+            </div>
+
+            <!-- Email -->
+            <div class="col-md-6">
+                <label asp-for="Email" class="form-label fw-semibold">Email Address</label>
+                <div class="input-group">
+                    <span class="input-group-text"><i class="bi bi-envelope-fill"></i></span>
+                    <input asp-for="Email" class="form-control" placeholder="example@email.com" type="email" />
+                </div>
+                <span asp-validation-for="Email" class="text-danger small"></span>
+            </div>
+
+            <!-- Phone -->
+            <div class="col-md-6">
+                <label asp-for="Phone" class="form-label">Phone No.</label>
+                <input asp-for="Phone"
+                       class="form-control"
+                       type="number"
+                       pattern="\d{10}"
+                       maxlength="10"
+                       title="Enter a 10-digit phone number"
+                       required />
+                <span asp-validation-for="Phone" class="text-danger"></span>
+            </div>
+
+            <!-- Profile Image -->
+            <div class="col-md-6">
+                <label class="form-label fw-semibold">Profile Image</label>
+                <div class="input-group">
+                    <input type="file" name="ProfileImageFile" class="form-control" accept="image/*" />
+                </div>
+                @if (!string.IsNullOrEmpty(Model.ProfileImage))
+                {
+                    <div class="mt-2">
+                    <img src="@Url.Content($"~/uploads/{Model.ProfileImage ?? "default.png"}")" width="100" alt="Current Profile Image" />
+                    </div>
+                }
+            </div>
+
+
+            <!-- Password -->
+
+          @*   <div class="col-md-6">
+                <label asp-for="PasswordHash" class="form-label fw-semibold">Password</label>
+                <div class="input-group">
+                    <span class="input-group-text"><i class="bi bi-lock-fill"></i></span>
+                    <input id="passwordInput" name="NewPassword" class="form-control" type="password" placeholder="Leave blank or enter new password" />
+                    <button type="button" class="btn btn-outline-secondary" onclick="togglePassword()">
+                        <i class="bi bi-eye-fill" id="eyeIcon"></i>
+                    </button>
+                </div>
+                <span asp-validation-for="PasswordHash" class="text-danger small"></span>
+            </div>
+        </div> *@
+
+        <!-- Actions -->
+        <div class="d-flex justify-content-between mt-5">
+            <a asp-action="Clients" class="btn btn-outline-secondary">
+                <i class="bi bi-arrow-left-circle"></i> Cancel
+            </a>
+            <button type="submit" class="btn btn-primary">
+                <i class="bi bi-check2-circle-fill"></i> Edit Client
+            </button>
+        </div>
+    </form>
+</div>
+
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+
+    <!-- Password Toggle Script -->
+    <script>
+        function togglePassword() {
+            const passwordInput = document.getElementById("passwordInput");
+            const eyeIcon = document.getElementById("eyeIcon");
+            if (passwordInput.type === "password") {
+                passwordInput.type = "text";
+                eyeIcon.classList.remove("bi-eye-fill");
+                eyeIcon.classList.add("bi-eye-slash-fill");
+            } else {
+                passwordInput.type = "password";
+                eyeIcon.classList.remove("bi-eye-slash-fill");
+                eyeIcon.classList.add("bi-eye-fill");
+            }
+        }
+    </script>
+    }

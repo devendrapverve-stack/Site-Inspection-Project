@@ -1,0 +1,27 @@
+﻿@{
+    ViewData["Title"] = "Verify OTP for Edit";
+}
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow">
+                <div class="card-header bg-info text-white">
+                    <h4 class="mb-0">Enter OTP to confirm changes</h4>
+                </div>
+                <div class="card-body">
+                    <form asp-action="VerifyOtpEdit" method="post">
+                        <div class="form-group">
+                            <label for="otp">OTP</label>
+                            <input type="text" name="otp" class="form-control" required />
+                        </div>
+                        <button type="submit" class="btn btn-info mt-3 w-100">Verify & Update</button>
+                    </form>
+                    @if (ViewBag.Error != null)
+                    {
+                        <div class="alert alert-danger mt-3">@ViewBag.Error</div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

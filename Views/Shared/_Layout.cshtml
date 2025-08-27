@@ -1,0 +1,313 @@
+﻿@using System.Security.Claims
+@{
+    var isAuthenticated = User.Identity?.IsAuthenticated ?? false;
+    var userRole = User.FindFirstValue(ClaimTypes.Role);
+    var userName = User.FindFirstValue(ClaimTypes.Name) ?? "User";
+    var profileImage = User.FindFirstValue("ProfileImage") ?? "";    // Assumes custom claim set at login
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] - Site Inspection</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" />
+    <link rel="stylesheet" href="~/css/site.css" />
+
+    <style>
+
+        body {
+            padding-top: 60px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+
+        .navbar.bg-primary {
+            background-color: #05004e !important;
+        }
+
+        .navbar-brand {
+            font-weight: bold;
+            color: floralwhite !important;
+        }
+
+        footer {
+            margin-top: 250px;
+            padding: 10px 0;
+            background-color: #f5f5f5;
+            text-align: center;
+        }
+
+        .content-wrapper {
+            padding: 20px;
+        }
+
+        body.dark-mode {
+            background-color: #121212;
+            color: #e0e0e0;
+        }
+
+            body.dark-mode footer {
+                background-color: #1f1f1f;
+            }
+
+        .dark-toggle {
+            cursor: pointer;
+        }
+
+        .profile-pic {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">Site Inspection Management</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarMenu">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <!-- Common Navigation -->
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Home" asp-action="Index">
+                         <!---------------<i class="bi bi-house-door"></i> ------------------------->
+                            </a>
+                        </li>
+
+                        @if (userRole == "Admin")
+                        {
+                            <!-- Admin Navigation -->
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Admin" asp-action="Index">
+                                    <i class="bi bi-speedometer2"></i> Dashboard
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Admin" asp-action="Clients">
+                                    <i class="bi bi-people"></i> Clients
+                                </a>
+                            </li>
+
+
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Admin" asp-action="Inspectors">
+                                    <i class="bi bi-person-badge"></i> Inspectors
+                                </a>
+                            </li>
+                             @*<li class="nav-item">
+                                <a class="nav-link" asp-controller="Admin" asp-action="CreateSite">
+                                    <i class="bi bi-file-earmark-text"></i> CreateSite
+                                </a>
+                              </li> *@
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Admin" asp-action="Sites">
+                                    <i class="bi bi-list-check"></i> Sites
+                                </a>
+                            </li>
+
+
+                                 <li class="nav-item">
+                                <a class="nav-link" asp-controller="Admin" asp-action="CreateAssignment">
+                                    <i class="bi bi-file-plus"></i> CreateAssignment
+                                </a>
+                            </li>
+
+                                 <li class="nav-item">
+                                <a class="nav-link" asp-controller="Admin" asp-action="AssignmentList">
+                                    <i class="bi bi-list-check"></i> Assignment
+                                </a>
+                            </li>
+                       
+                        @*     <li class="nav-item">
+                                <a class="nav-link" asp-controller="Admin" asp-action="ReassessmentList">
+                                    <i class="bi bi-eye-fill"></i>RequestReassessment
+                                </a>
+                            </li> *@
+
+                         @*    <li class="nav-item">
+                                <a class="nav-link" asp-controller="Admin" asp-action="CreateAssignment">
+                                    <i class="bi bi-pencil"></i> CreateAssignment
+                                </a>
+                            </li> *@                        
+                        }
+
+                        else if (userRole == "Inspector")
+                        {
+                            <!-- Inspector Navigation -->
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Inspector" asp-action="Index">
+                                    <i class="bi bi-speedometer"></i> Dashboard
+                                </a>
+                            </li>
+                            //------------- Site list------------------------------
+                           @*<li class="nav-item">
+                                <a class="nav-link" asp-controller="Inspector" asp-action="Sites">
+                                    <i class="bi bi-list-check"></i> Sites
+                                </a>
+                            </li>*@
+                            //---------------------Assigned Site List-2----------------------------------
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Inspector" asp-action="AssignmentList">
+                                    <i class="bi bi-list-check"></i> View Assignments
+                                </a>
+                            </li>
+                            //---------------Assigned site List--------------------------------
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Inspector" asp-action="CreateInspection">
+                                    <i class="bi bi-file-plus"></i> Create Inspection Reports
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Inspector" asp-action="MyReports">
+                                    <i class="bi bi-file-earmark-text"></i> View Inspection Reports
+                                </a>
+                            </li>
+
+                            
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Inspector" asp-action="ReassessmentList">
+                                    <i class="bi bi-list"></i> View Reassessments
+                                </a>
+                            </li>
+
+                            @*<li class="nav-item">
+                                <a class="nav-link" asp-controller="Inspector" asp-action="CreateAssignment">
+                                    <i class="bi bi-pencil"></i> CreateAssignment
+                                </a>
+                            </li> *@
+
+
+                        }
+                        else if (userRole == "Client")
+                        {
+                            <!-- Client Navigation -->
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Client" asp-action="Index">
+                                    <i class="bi bi-speedometer"></i> Dashboard
+                                </a>
+                            </li>
+
+                            //-------------Assigned Site list------------------------------
+                         @*    <li class="nav-item">
+                                <a class="nav-link" asp-controller="Client" asp-action="Sites">
+                                    <i class="bi bi-list-check"></i> Sites
+                                </a>
+                            </li> *@
+
+                              <li class="nav-item">
+                                <a class="nav-link" asp-controller="Client" asp-action="AssignmentList">
+                                    <i class="bi bi-list-check"></i> View Assignments
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Client" asp-action="MyReports">
+                                    <i class="bi bi-file-earmark-text"></i> View Inspection Reports
+                                </a>
+                            </li>
+                        
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Client" asp-action="ReassessmentList">
+                                    <i class="bi bi-list"></i> View Reassessments
+                                </a>
+                            </li>
+                        }
+                        
+
+                        <!-- Profile (all roles) -->
+                        @if (isAuthenticated)
+                        {
+                            <li class="nav-item">
+                                @*  <a class="nav-link" asp-controller="Auth" asp-action="Profile">
+                            <i class="bi bi-person-circle"></i> Profile
+                            </a> *@
+                            </li>
+                        }
+                    </ul>
+
+                    <!-- Right-Side Login/Logout -->
+                    <ul class="navbar-nav ms-auto">
+                        @if (isAuthenticated)
+                        {
+                            <li class="nav-item d-flex align-items-center me-2">
+                                @if (!string.IsNullOrEmpty(profileImage))
+                                {
+                                    <img src="@profileImage" alt="Profile" class="profile-pic" />
+                                }
+                                else
+                                {
+                                    <i class="bi bi-person-circle text-light fs-5 me-1"></i>
+                                }
+                                <span class="text-light">@userName</span>
+                            </li>
+                            <li class="nav-item">
+                                <form asp-controller="Auth" asp-action="Logout" method="post" class="d-inline">
+                                    <button type="submit" class="nav-link btn btn-link text-danger" style="text-decoration: none;">
+                                        <i class="bi bi-box-arrow-right"></i> Logout
+                                    </button>
+                                </form>
+                            </li>
+
+                        }
+                        else
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link text-warning" asp-controller="Auth" asp-action="Login">
+                                    <i class="bi bi-box-arrow-in-right"></i> Login
+                                </a>
+                            </li>
+                        }
+                        <li class="nav-item">
+                            <a class="nav-link text-light dark-toggle" onclick="toggleDarkMode()" title="Toggle Dark Mode">
+                                <i class="bi bi-moon-stars-fill"></i>
+                            </a>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container content-wrapper">
+        @RenderBody()
+    </main>
+
+    <footer>
+        <div class="text-muted">
+            &copy; @DateTime.Now.Year - Site Inspection Management System
+        </div>
+    </footer>
+
+    <script>
+        function toggleDarkMode() {
+            document.body.classList.toggle('dark-mode');
+            localStorage.setItem('theme', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+        }
+
+        window.onload = () => {
+            const savedTheme = localStorage.getItem('theme');
+            const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+
+            if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+                document.body.classList.add('dark-mode');
+            }
+        };
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    @RenderSection("Scripts", required: false)
+</body>
+</html>
+

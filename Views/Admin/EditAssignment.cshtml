@@ -1,0 +1,102 @@
+﻿@model SiteInspectionManagement11.Dtos.CreateAssignmentDto
+
+@{
+    ViewData["Title"] = "Edit Assignment";
+}
+
+@if (TempData["ErrorMessageEditAssignment"] != null)
+{
+    <div class="alert alert-danger alert-dismissible fade show mt-3" role="alert">
+        @TempData["ErrorMessageEditAssignment"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-12 col-md-10 col-lg-8 bg-light p-4 rounded shadow-sm">
+            <h2 class="mb-4 text-primary">
+                <i class="bi bi-pencil-square me-2"></i> Edit Assignment
+            </h2>
+
+            <form asp-action="EditAssignment" method="post" class="needs-validation" novalidate>
+                @Html.ValidationSummary(true, "", new { @class = "text-danger small mb-3" })
+                <input type="hidden" asp-for="SiteId" />
+                     
+                <!--------Site-------->
+                <div class="mb-3">
+                    <label class="form-label fw-semibold" data-bs-toggle="tooltip" title="Assign an Site">
+                        <i class="bi bi-building"></i> Site
+                    </label>
+                    <select asp-for="SiteId" class="form-select" asp-items="ViewBag.Sites">
+                        <option value="">-- Select Site --</option>
+                    </select>
+                    <span asp-validation-for="SiteId" class="text-danger small"></span>
+                </div>
+
+                <!-- Inspector -->
+                <div class="mb-3">
+                    <label class="form-label fw-semibold" data-bs-toggle="tooltip" title="Assign an Inspector">
+                        <i class="bi bi-person-badge"></i> Inspector
+                    </label>
+                    <select asp-for="InspectorId" class="form-select" asp-items="ViewBag.Inspectors">
+                        <option value="">-- Select Inspector --</option>
+                    </select>
+                    <span asp-validation-for="InspectorId" class="text-danger small"></span>
+                </div>
+                <!-- Client -->
+                <div class="mb-3">
+                    <label class="form-label fw-semibold" data-bs-toggle="tooltip" title="Assign a Client">
+                        <i class="bi bi-person"></i> Client
+                    </label>
+                    <select asp-for="ClientId" class="form-select" asp-items="ViewBag.Clients">
+                        <option value="">-- Select Client --</option>
+                    </select>
+                    <span asp-validation-for="ClientId" class="text-danger small"></span>
+                </div>
+
+                <!-- Start Date -->
+                <div class="mb-3">
+                    <label class="form-label fw-semibold" data-bs-toggle="tooltip" title="When the assignment starts">
+                        <i class="bi bi-calendar-event"></i> Start Date
+                    </label>
+                    <input asp-for="StartDate" type="date" class="form-control" />
+                    <span asp-validation-for="StartDate" class="text-danger small"></span>
+                </div>
+
+                <!-- End Date -->
+                <div class="mb-3">
+                    <label class="form-label fw-semibold" data-bs-toggle="tooltip" title="Expected end of assignment">
+                        <i class="bi bi-calendar-x"></i> End Date
+                    </label>
+                    <input asp-for="EndDate" type="date" class="form-control" />
+                    <span asp-validation-for="EndDate" class="text-danger small"></span>
+                </div>
+
+                <!-- Buttons -->
+                <div class="d-flex justify-content-between mt-4">
+                    <a asp-action="AssignmentList" class="btn btn-outline-secondary">
+                        <i class="bi bi-arrow-left-circle"></i> Back
+                    </a>
+                    <button type="submit" class="btn btn-success">
+                        <i class="bi bi-save"></i> Edit
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script>
+        // Enable Bootstrap tooltips
+        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+        tooltipTriggerList.forEach(function (tooltipTriggerEl) {
+            new bootstrap.Tooltip(tooltipTriggerEl);
+        });
+    </script>
+}

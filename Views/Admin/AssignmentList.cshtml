@@ -1,0 +1,72 @@
+﻿@using System.Linq
+@model List<SiteInspectionManagement11.Dtos.CreateAssignmentDto>
+@{
+    ViewData["Title"] = "AssignmentList";
+}
+
+@if (TempData["SuccessMessageAssignmentList"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show mt-3" role="alert">
+        @TempData["SuccessMessageAssignmentList"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+<div class="d-flex justify-content-between align-items-center mt-3">
+    <h2 class="mb-4 text-primary"><i class="bi bi-list-task"></i> Assignment List</h2>
+
+    <a asp-action="CreateAssignment"  class="btn btn-success">
+        <i class="bi bi-plus-circle"></i> Add Assignment
+    </a>
+</div>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info">No assignments found.</div>
+    }
+    else
+    {
+        <table class="table table-bordered table-striped table-hover">
+            <thead class="table-dark">
+                <tr>
+                    <th>Site Name</th>                  
+                    <th>Location</th>
+                    <th>Site Image</th>
+                    <th>Inspector Name</th>
+                    <th>Inspector(Phone No.)</th>
+                    <th>Client Name</th>
+                    <th>Client(Phone No.)</th>                   
+                    <th>Start Date</th>
+                    <th>End Date</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var assignment in Model)
+                {
+                    <tr>
+                        <td>@assignment.SiteName</td>
+                        <td>@assignment.Location</td>
+                    <td>
+                        <img src="@assignment.ImagePath" alt="Image" style="max-height: 100px;" />
+                    </td>
+                        <td>@assignment.InspectorName</td>
+                        <td>@assignment.InspectorPhone</td>
+                        <td>@assignment.ClientName</td>
+                        <td>@assignment.ClientPhone</td>
+                   
+                        <td>@assignment.StartDate.ToString("yyyy-MM-dd")</td>
+                        <td>@assignment.EndDate?.ToString("yyyy-MM-dd")</td>
+                        <td>
+                            <a asp-action="EditAssignment" asp-route-id="@assignment.SiteId" class="btn btn-sm btn-warning">Edit</a>
+                            <form asp-action="DeleteAssignment" asp-route-id="@assignment.SiteId" method="post" class="d-inline">
+                                <button type="submit" class="btn btn-sm btn-danger" onclick="return confirm('Are you sure to delete this assignment?')">Delete</button>
+                            </form>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+</div>
+</<div>

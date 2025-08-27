@@ -1,0 +1,166 @@
+﻿@model SiteInspectionManagement11.Models.User
+
+@{
+    ViewData["Title"] = "Edit Inspector";
+}
+
+<div class="container mt-5">
+    <div class="accordion" id="editInspectorAccordion">
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+                <button class="accordion-button fw-bold text-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseForm" aria-expanded="true" aria-controls="collapseForm">
+                    <i class="bi bi-pencil-square me-2"></i> Edit Inspector Information
+                </button>
+            </h2>
+            <div id="collapseForm" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#editInspectorAccordion">
+                <div class="accordion-body bg-light rounded shadow-sm">
+
+                    <!-- Toast Messages -->
+                    <div class="toast-container position-fixed top-0 end-0 p-3">
+                        <div class="toast align-items-center text-white bg-success border-0" id="successToast" role="alert">
+                            <div class="d-flex">
+                                <div class="toast-body">
+                                    Inspector updated successfully!
+                                </div>
+                                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+                            </div>
+                        </div>
+
+                        <div class="toast align-items-center text-white bg-danger border-0" id="errorToast" role="alert">
+                            <div class="d-flex">
+                                <div class="toast-body">
+                                    Error updating inspector.
+                                </div>
+                                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Form Starts -->
+                    <form asp-action="EditInspector" enctype="multipart/form-data"  method="post" class="needs-validation" novalidate>
+                        <input type="hidden" asp-for="Id" />
+
+                        <div class="row g-4">
+                            <!-- First Name -->
+                            <div class="col-md-6">
+                                <label asp-for="FirstName" class="form-label fw-semibold">First Name</label>
+                                <div class="input-group">
+                                    <span class="input-group-text"><i class="bi bi-person-fill"></i></span>
+                                    <input asp-for="FirstName" class="form-control" placeholder="Enter first name" />
+                                </div>
+                                <span asp-validation-for="FirstName" class="text-danger small"></span>
+                            </div>
+
+                            <!-- Last Name -->
+                            <div class="col-md-6">
+                                <label asp-for="LastName" class="form-label fw-semibold">Last Name</label>
+                                <div class="input-group">
+                                    <span class="input-group-text"><i class="bi bi-person-fill"></i></span>
+                                    <input asp-for="LastName" class="form-control" placeholder="Enter last name" />
+                                </div>
+                                <span asp-validation-for="LastName" class="text-danger small"></span>
+                            </div>
+
+                            <!-- Address -->
+                            <div class="col-md-6">
+                                <label asp-for="Address" class="form-label fw-semibold">Address</label>
+                                <div class="input-group">
+                                    <span class="input-group-text"><i class="bi bi-geo-alt-fill"></i></span>
+                                    <input asp-for="Address" class="form-control" placeholder="Enter address" />
+                                </div>
+                                <span asp-validation-for="Address" class="text-danger small"></span>
+                            </div>
+
+                            <!-- Email -->
+                            <div class="col-md-6">
+                                <label asp-for="Email" class="form-label fw-semibold">Email</label>
+                                <div class="input-group">
+                                    <span class="input-group-text"><i class="bi bi-envelope-fill"></i></span>
+                                    <input asp-for="Email" type="email" class="form-control" placeholder="Enter email address" />
+                                </div>
+                                <span asp-validation-for="Email" class="text-danger small"></span>
+                            </div>
+
+                            <!-- Phone -->
+                            <div class="col-md-6">
+                                <label asp-for="Phone" class="form-label">Phone No.</label>
+                                <input asp-for="Phone"
+                                       class="form-control"
+                                       type="number"
+                                       pattern="\d{10}"
+                                       maxlength="10"
+                                       title="Enter a 10-digit phone number"
+                                       required />
+                                <span asp-validation-for="Phone" class="text-danger"></span>
+                            </div>
+
+                            <!-- Profile Image -->
+
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Profile Image</label>
+                                <div class="input-group">
+                                    <input type="file" name="ProfileImageFile" class="form-control" accept="image/*" />
+                                </div>
+                                @if (!string.IsNullOrEmpty(Model.ProfileImage))
+                                {
+                                    <div class="mt-2">
+                                        <img src="@Url.Content($"~/uploads/{Model.ProfileImage ?? "default.png"}")" width="100" alt="Current Profile Image" />
+                                    </div>
+                                }
+                            </div>
+
+
+                            <!-- Password -->
+
+                          @*      <div class="col-md-6">
+                                <label asp-for="PasswordHash" class="form-label fw-semibold">Password</label>
+                                <div class="input-group">
+                                    <span class="input-group-text"><i class="bi bi-lock-fill"></i></span>
+                                    <input id="passwordInput" name="NewPassword" class="form-control" type="password" placeholder="Leave blank or enter new password" />
+                                    <button type="button" class="btn btn-outline-secondary" onclick="togglePassword()">
+                                        <i class="bi bi-eye-fill" id="eyeIcon"></i>
+                                    </button>
+                                </div>
+                                <span asp-validation-for="PasswordHash" class="text-danger small"></span>
+                            </div>
+                        </div> *@
+
+                        <!-- Actions -->
+                        <div class="d-flex justify-content-between mt-5">
+                            <a asp-action="Inspectors" class="btn btn-outline-secondary">
+                                <i class="bi bi-arrow-left-circle"></i> Cancel
+                            </a>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="bi bi-check2-circle"></i> Edit Inspector
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+
+    <!-- Password Toggle Script -->
+    <script>
+        function togglePassword() {
+            const passwordInput = document.getElementById("passwordInput");
+            const eyeIcon = document.getElementById("eyeIcon");
+            if (passwordInput.type === "password") {
+                passwordInput.type = "text";
+                eyeIcon.classList.remove("bi-eye-fill");
+                eyeIcon.classList.add("bi-eye-slash-fill");
+            } else {
+                passwordInput.type = "password";
+                eyeIcon.classList.remove("bi-eye-slash-fill");
+                eyeIcon.classList.add("bi-eye-fill");
+            }
+        }
+    </script>
+
+    <!-- Example Toast Trigger (Simulated for Demo) -->
+
+}

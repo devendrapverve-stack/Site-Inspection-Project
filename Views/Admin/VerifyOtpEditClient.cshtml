@@ -1,0 +1,56 @@
+﻿@{
+    ViewData["Title"] = "Verify OTP for Client Update";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow">
+                <div class="card-header bg-info text-white">
+                    <h4 class="mb-0">Enter OTP to confirm Client update</h4>
+                </div>
+                <div class="card-body">
+                    <form asp-action="VerifyOtpEditClient" method="post">
+                        <div class="form-group">
+                            <label for="otp">OTP</label>
+                            <input type="text" name="otp" class="form-control" required maxlength="6" />
+                        </div>
+                        <button type="submit" class="btn btn-info mt-3 w-100">Verify & Update</button>
+                    </form>
+
+                    @if (ViewBag.Error != null)
+                    {
+                        <div class="alert alert-danger mt-3">@ViewBag.Error</div>
+                    }
+
+                    <div class="text-center mt-3">
+                        <span id="timerText" class="text-muted">Resend available in <strong id="countdown">60</strong> seconds</span>
+
+                        <form asp-action="ResendOtpEditClient" method="post" class="mt-2">
+                            <button id="resendBtn" type="submit" class="btn btn-outline-secondary" disabled>Resend OTP</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        let secondsLeft = 60;
+        const countdownElem = document.getElementById("countdown");
+        const resendBtn = document.getElementById("resendBtn");
+
+        const timer = setInterval(function () {
+            secondsLeft--;
+            countdownElem.textContent = secondsLeft;
+
+            if (secondsLeft <= 0) {
+                clearInterval(timer);
+                document.getElementById("timerText").textContent = "Didn't receive OTP?";
+                resendBtn.disabled = false;
+            }
+        }, 1000);
+    </script>
+}

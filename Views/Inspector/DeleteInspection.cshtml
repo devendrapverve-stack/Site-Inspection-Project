@@ -1,0 +1,12 @@
+﻿@model SiteInspectionManagement11.Models.InspectionReport
+
+<h2>Delete Inspection Report</h2>
+
+<div>
+    <h4>Are you sure you want to delete this inspection for site: @Model.Site.Name?</h4>
+    <form asp-action="DeleteConfirmed" method="post">
+        <input type="hidden" asp-for="Id" />
+        <button type="submit" class="btn btn-danger">Delete</button>
+        <a asp-action="MyReports" class="btn btn-secondary">Cancel</a>
+    </form>
+</div>

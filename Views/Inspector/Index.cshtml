@@ -1,0 +1,148 @@
+﻿@{
+    ViewData["Title"] = "Inspector Dashboard";
+    var inspectorName = User.Identity.Name;
+    var totalSites = ViewBag.TotalSites ?? 0;
+    var assignedSites = ViewBag.AssignedSites ?? 0;
+    var completedReports = ViewBag.CompletedReports ?? 0;
+  //  var reassessmentRequests = ViewBag.ReassessmentRequests ?? 0;
+    var dotChartData = ViewBag.DotChartData as List<int>;
+    var dateLabels = ViewBag.DateLabels as List<string>;
+    var thisMonthAssignments = ViewBag.ThisMonthAssignments as List<int>;
+    var thisMonthCompletedReports = ViewBag.ThisMonthCompletedReports as List<int>;
+}
+
+<div class="container mt-4">
+    <!-- Header -->
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <img src="@Url.Content($"~/uploads/{ViewBag.ProfileImage ?? "default.png"}")"
+             class="border shadow-sm"
+             alt="Profile Image"
+             style="width: 80px; height: 80px; object-fit: cover;" />
+        <h2 class="text-primary">
+            <i class="bi bi-house-door-fill"></i> Welcome, @inspectorName
+        </h2>
+    </div>
+
+    <!-- Summary Cards -->
+    <div class="row text-center mb-4">
+        <div class="col-md-4 mb-3">
+            <div class="card shadow-sm border-0 p-3">
+                <h5>Assigned Sites</h5>
+                <p class="display-6 text-warning fw-bold">@assignedSites</p>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card shadow-sm border-0 p-3">
+                <h5>Completed Reports</h5>
+                <p class="display-6 text-success fw-bold">@completedReports</p>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card shadow-sm border-0 p-3">
+                <h5>Reassessment Requests</h5>
+                <p class="display-6 text-danger fw-bold">@ViewBag.ReassessmentCount</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Charts -->
+    <div class="row">
+        <div class="col-md-6 mb-4">
+            <div class="card shadow-sm p-3">
+                <h5 class="text-center">Overall Activity Per Day (Dot Curve)</h5>
+                <canvas id="dotChart"></canvas>
+            </div>
+        </div>
+
+        <div class="col-md-6 mb-4">
+            <div class="card shadow-sm p-3">
+                <h5 class="text-center">This Month - Daily Assignments vs Completed</h5>
+                <canvas id="monthlyChart"></canvas>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Chart.js Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+    const dateLabels = @Html.Raw(Json.Serialize(dateLabels));
+    const dotChartData = @Html.Raw(Json.Serialize(dotChartData));
+    const thisMonthAssignments = @Html.Raw(Json.Serialize(thisMonthAssignments));
+    const thisMonthCompletedReports = @Html.Raw(Json.Serialize(thisMonthCompletedReports));
+
+    // Dot Curve Chart
+    const dotCtx = document.getElementById('dotChart').getContext('2d');
+    new Chart(dotCtx, {
+        type: 'line',
+        data: {
+            labels: dateLabels,
+            datasets: [{
+                label: 'Records',
+                data: dotChartData,
+                borderColor: 'rgba(54, 162, 235, 1)',
+                backgroundColor: 'rgba(54, 162, 235, 0.2)',
+                tension: 0.3,
+                fill: true,
+                pointRadius: 3
+            }]
+        },
+        options: {
+            responsive: true,
+            scales: {
+                y: {
+                    beginAtZero: true,
+                    ticks: {
+                        stepSize: 1,
+                        callback: function (value) {
+                            return value.toFixed(1);
+                        }
+                    }
+                }
+            }
+        }
+    });
+
+    // Monthly Comparison Chart
+    const monthlyCtx = document.getElementById('monthlyChart').getContext('2d');
+    new Chart(monthlyCtx, {
+        type: 'line',
+        data: {
+            labels: dateLabels,
+            datasets: [
+                {
+                    label: 'Assignments',
+                    data: thisMonthAssignments,
+                    borderColor: 'orange',
+                    backgroundColor: 'rgba(255, 165, 0, 0.2)',
+                    tension: 0.3,
+                    fill: true,
+                    pointRadius: 3
+                },
+                {
+                    label: 'Completed Reports',
+                    data: thisMonthCompletedReports,
+                    borderColor: 'green',
+                    backgroundColor: 'rgba(0, 128, 0, 0.2)',
+                    tension: 0.3,
+                    fill: true,
+                    pointRadius: 3
+                }
+            ]
+        },
+        options: {
+            responsive: true,
+            scales: {
+                y: {
+                    beginAtZero: true,
+                    ticks: {
+                        stepSize: 1,
+                        callback: function (value) {
+                            return value.toFixed(1);
+                        }
+                    }
+                }
+            }
+        }
+    });
+</script>

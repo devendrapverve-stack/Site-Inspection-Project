@@ -1,0 +1,193 @@
+﻿@{
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" />
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+    body {
+        background-color: burlywood;
+        background-image: url('/images/dashboard-bg.jpg'); /* Optional background */
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        min-height: 100vh;
+    }
+
+    .dashboard-container {
+        background-color: rgba(255, 255, 255, 0.9);
+        padding: 40px;
+        border-radius: 12px;
+        max-width: 1200px;
+        margin: 0 auto;
+        margin-top: 60px;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .summary-card {
+        background-color: #f8f9fa;
+        border-left: 5px solid #007bff;
+        border-radius: 10px;
+        padding: 20px;
+        text-align: center;
+        box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+
+        .summary-card h4 {
+            margin: 10px 0 5px;
+            font-size: 20px;
+        }
+
+        .summary-card span {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+    .btn-block {
+        margin-top: 10px;        
+        width: 100%;
+    }
+</style>
+
+<div class="dashboard-container">
+    <h2 class="text-center mb-4">Admin Dashboard</h2>
+
+    <div class="container mt-4">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <img src="@Url.Content($"~/uploads/{ViewBag.ProfileImage ?? "default.png"}")"
+                 class="me-3"
+                 alt="Profile Image"
+                 style="width: 80px; height: 80px; object-fit: cover;">
+            <h2 class="text-primary">
+                <i class="bi bi-house-door-fill"></i> Welcome, @User.Identity.Name
+            </h2>
+        </div>
+
+    <!-- Dot Graph Behind Summary -->
+    <div class="mb-5">
+        <canvas id="dotChart" height="100"></canvas>
+    </div>
+
+    <!-- Summary Cards -->
+    <div class="row g-4 mb-5">
+        <div class="col-md-6">
+            <div class="summary-card text-primary">
+                <i class="bi bi-person-lines-fill fs-2"></i>
+                <h4>Clients</h4>
+                <span>@ViewBag.ClientCount</span>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="summary-card text-success">
+                <i class="bi bi-person-badge-fill fs-2"></i>
+                <h4>Inspectors</h4>
+                <span>@ViewBag.InspectorCount</span>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="summary-card text-info">
+                <i class="bi bi-building fs-2"></i>
+                <h4>Sites</h4>
+                <span>@ViewBag.SiteCount</span>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="summary-card text-warning">
+                <i class="bi bi-list-task fs-2"></i>
+                <h4>Assignments</h4>
+                <span>@ViewBag.AssignmentCount</span>
+            </div>
+        </div>
+        @* <div class="col-md-6">
+            <div class="summary-card text-danger">
+                <i class="bi bi-arrow-repeat fs-2"></i>
+                <h4>Reassessment Requests</h4>
+                <span>@ViewBag.RequestCount</span>
+            </div>
+        </div> *@
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="row g-3 mb-3">
+        <div class="col-md-6">
+            <a href="@Url.Action("Clients")" class="btn btn-primary btn-block">
+                <i class="bi bi-person-lines-fill"></i> Manage Clients
+            </a>
+        </div>
+        <div class="col-md-6">
+                <a href="@Url.Action("Inspectors")" class="btn btn-success btn-block">
+                <i class="bi bi-person-badge-fill"></i> Manage Inspectors
+            </a>
+        </div>
+        <div class="col-md-6">
+            <a href="@Url.Action("Sites")" class="btn btn-info btn-block">
+                <i class="bi bi-building"></i> Manage Sites
+            </a>
+        </div>
+        <div class="col-md-6">
+            <a href="@Url.Action("AssignmentList")" class="btn btn-warning btn-block">
+                <i class="bi bi-list-task"></i> Manage Assignments
+            </a>
+        </div>
+     @*    <div class="col-md-6">
+            <a href="@Url.Action("ReassessmentList")" class="btn btn-warning btn-block">
+                <i class="bi bi-arrow-repeat"></i> Reassessment Requests
+            </a>
+        </div>
+    </div> *@
+
+    <!-- Print Button -->
+   @*  <div class="text-end">
+        <button class="btn btn-outline-dark" onclick="window.print()">
+            <i class="bi bi-printer"></i> Print Dashboard
+        </button>
+    </div>
+</div> *@
+ 
+<!-- Chart Script -->
+<script>
+    const dotCtx = document.getElementById('dotChart');
+
+    new Chart(dotCtx, {
+        type: 'line',
+        data: {
+            labels: ['Clients', 'Inspectors', 'Sites', 'Assignments'],
+            datasets: [{
+                label: 'Entity Curve',
+                data: [@ViewBag.ClientCount, @ViewBag.InspectorCount, @ViewBag.SiteCount, @ViewBag.AssignmentCount],
+                borderColor: 'rgba(0, 123, 255, 0.9)',
+                backgroundColor: 'rgba(0, 123, 255, 0.2)',
+                fill: true,
+                tension: 0.4,
+                pointBackgroundColor: 'rgba(0, 123, 255, 1)',
+                pointRadius: 5,
+                pointHoverRadius: 8,
+            }]
+        },
+        options: {
+            responsive: true,
+            plugins: {
+                legend: { display: false },
+                title: {
+                    display: true,
+                    text: 'Record Distribution (Dot Curve) '
+                }
+            },
+                        scales: {
+                            y: {
+                                beginAtZero: true,
+                                ticks: {
+                                    stepSize: 1,  
+                                    callback: function (value) {
+                                        return value.toFixed(1); 
+                                    }
+                                }
+                            },
+                            x: {
+                                // X-axis remains categorical (Clients, Inspectors, etc.)
+                            }
+                        }
+                    }
+                });
+            </script>

@@ -1,0 +1,89 @@
+﻿@model IEnumerable<SiteInspectionManagement11.Models.User>
+
+@{
+    ViewData["Title"] = "Client Management";
+}
+
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger alert-dismissible fade show mt-3" role="alert">
+        @TempData["Error"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show mt-3" role="alert">
+        @TempData["Success"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+
+<div class="d-flex justify-content-between align-items-center mt-3 mb-4">
+    <h2 class="mb-0 text-primary">
+        <i class="bi bi-people-fill"></i> Client List
+    </h2>
+    <a asp-action="CreateClient" class="btn btn-success">
+        <i class="bi bi-plus-circle"></i> Add Client
+    </a>
+</div>
+
+<!-- Clients Table -->
+<table class="table table-bordered table-striped">
+    <thead class="table-primary">
+        <tr>
+            <th>First Name</th>
+            <th>Last Name</th>
+            <th>Address</th>
+            <th>Email</th>  
+            <th>Profile Image</th>
+            <th>Status</th>
+            <th class="text-center">Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var client in Model)
+        {
+            <tr>
+                <td>@client.FirstName</td>
+                <td>@client.LastName</td>
+                <td>@client.Address</td>
+                <td>@client.Email</td>
+                <td>
+                    <img src="~/uploads/@client.ProfileImage" alt="Profile Image" width="100" height="100" />
+                </td>
+
+                <td>@(client.EmailConfirmed ? "Activated" : "Not Activated")</td>
+                <td class="text-center">
+                    <a asp-action="EditClient" asp-route-id="@client.Id" class="btn btn-warning btn-sm me-1">
+                        <i class="bi bi-pencil-square"></i> Edit
+                    </a>
+                    <form asp-action="DeleteClient" method="post" class="d-inline" onsubmit="return confirm('Are you sure you want to delete this Client?');">
+                        <input type="hidden" name="id" value="@client.Id" />
+                        <button type="submit" class="btn btn-danger btn-sm">
+                            <i class="bi bi-trash-fill"></i> Delete
+                        </button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<!-- Display success/message alerts -->
+@if (TempData["Message"] != null)
+{
+    <div class="alert alert-info alert-dismissible fade show mt-3" role="alert">
+        @TempData["Message"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+@* <!-- Add Client Button -->
+<div class="d-flex justify-content-between align-items-center mt-3">
+    <a asp-action="CreateClient" class="btn btn-primary">
+        <i class="bi bi-plus-circle"></i> Add Client
+    </a>
+</div> *@

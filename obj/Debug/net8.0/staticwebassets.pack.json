@@ -1,0 +1,1441 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\SiteInspectionManagement11.bundle.scp.css",
+      "PackagePath": "staticwebassets\\SiteInspectionManagement11.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\.jpg",
+      "PackagePath": "staticwebassets\\images\\.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\Admindashboard1.jpg",
+      "PackagePath": "staticwebassets\\images\\Admindashboard1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\Admindashboard2.jpg",
+      "PackagePath": "staticwebassets\\images\\Admindashboard2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\Admindashboard3.jpg",
+      "PackagePath": "staticwebassets\\images\\Admindashboard3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\Admindashboard5.avif",
+      "PackagePath": "staticwebassets\\images\\Admindashboard5.avif"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\Garaph-2Image.jpg",
+      "PackagePath": "staticwebassets\\images\\Garaph-2Image.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\Graph-1Image.jpg",
+      "PackagePath": "staticwebassets\\images\\Graph-1Image.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\Graph-3Image.jpg",
+      "PackagePath": "staticwebassets\\images\\Graph-3Image.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\Inspectionmanagement2.jpg",
+      "PackagePath": "staticwebassets\\images\\Inspectionmanagement2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\NewImage2.webp",
+      "PackagePath": "staticwebassets\\images\\NewImage2.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\Site-Inspection-800x384.jpg",
+      "PackagePath": "staticwebassets\\images\\Site-Inspection-800x384.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\SiteInspectionManagement.png",
+      "PackagePath": "staticwebassets\\images\\SiteInspectionManagement.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\Siteimage3.jpg",
+      "PackagePath": "staticwebassets\\images\\Siteimage3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\graph1pic.jpg",
+      "PackagePath": "staticwebassets\\images\\graph1pic.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\illustration-construction-site (1).jpg",
+      "PackagePath": "staticwebassets\\images\\illustration-construction-site (1).jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\illustration-construction-site (2).jpg",
+      "PackagePath": "staticwebassets\\images\\illustration-construction-site (2).jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\illustration-construction-site.jpg",
+      "PackagePath": "staticwebassets\\images\\illustration-construction-site.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\linkinimage2.png",
+      "PackagePath": "staticwebassets\\images\\linkinimage2.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\01b75e5b-2ce0-44e9-98cd-e10ac6f558a2_Screenshot (1).png",
+      "PackagePath": "staticwebassets\\images\\sites\\01b75e5b-2ce0-44e9-98cd-e10ac6f558a2_Screenshot (1).png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\05516e9c-70e2-4ada-8e1c-209d368c5649.png",
+      "PackagePath": "staticwebassets\\images\\sites\\05516e9c-70e2-4ada-8e1c-209d368c5649.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\0683c393-f171-45c9-a333-131e4e4fe9c1.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\0683c393-f171-45c9-a333-131e4e4fe9c1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\08585334-a13d-459c-943d-48a366ae598b.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\08585334-a13d-459c-943d-48a366ae598b.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\0f837a4c-73c1-4092-979c-7a80e16d147e.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\0f837a4c-73c1-4092-979c-7a80e16d147e.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\11aed644-f22d-45c2-be61-403ebec3289b_Screenshot 2025-06-18 145658.png",
+      "PackagePath": "staticwebassets\\images\\sites\\11aed644-f22d-45c2-be61-403ebec3289b_Screenshot 2025-06-18 145658.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\19f8d487-c31b-4c20-8ef5-711c682c323b.png",
+      "PackagePath": "staticwebassets\\images\\sites\\19f8d487-c31b-4c20-8ef5-711c682c323b.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\1bae152c-3339-4e1c-9d58-81810c67afec.png",
+      "PackagePath": "staticwebassets\\images\\sites\\1bae152c-3339-4e1c-9d58-81810c67afec.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\1d716490-2489-45e3-afe0-3f3fdd967d97_walldamage.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\1d716490-2489-45e3-afe0-3f3fdd967d97_walldamage.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\1dbee0d4-723a-47d0-9e58-c34afd471976_Screenshot 2024-08-20 153029.png",
+      "PackagePath": "staticwebassets\\images\\sites\\1dbee0d4-723a-47d0-9e58-c34afd471976_Screenshot 2024-08-20 153029.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\2a9bfd71-52cd-4ebb-8bbe-9c1fb712ddc7.webp",
+      "PackagePath": "staticwebassets\\images\\sites\\2a9bfd71-52cd-4ebb-8bbe-9c1fb712ddc7.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\2bf95492-8fa9-4c74-a923-168a3ff0721b.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\2bf95492-8fa9-4c74-a923-168a3ff0721b.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\2ca70633-5189-4966-afb9-31e2db22fdc0_Screenshot (1).png",
+      "PackagePath": "staticwebassets\\images\\sites\\2ca70633-5189-4966-afb9-31e2db22fdc0_Screenshot (1).png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\2f74d454-22e7-42e7-916e-6d28d6574b35_damagewallimage.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\2f74d454-22e7-42e7-916e-6d28d6574b35_damagewallimage.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\3c82f2f1-bc17-4942-9989-b3f0c7d9eb4c.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\3c82f2f1-bc17-4942-9989-b3f0c7d9eb4c.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\3d4b01dc-e563-41aa-9cc9-f589b6d2dd8c_Wall.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\3d4b01dc-e563-41aa-9cc9-f589b6d2dd8c_Wall.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\41131b02-995c-4b85-bd9b-71eb43e5de42.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\41131b02-995c-4b85-bd9b-71eb43e5de42.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\4776be3e-0710-4104-816f-018386f4cd0b_prehladImageSite.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\4776be3e-0710-4104-816f-018386f4cd0b_prehladImageSite.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\49227b4a-1e4d-4bea-a074-47edf23b1d73.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\49227b4a-1e4d-4bea-a074-47edf23b1d73.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\4bcb6b23-a2bb-44b1-a9b1-10453f955546_Screenshot 2024-08-20 153029.png",
+      "PackagePath": "staticwebassets\\images\\sites\\4bcb6b23-a2bb-44b1-a9b1-10453f955546_Screenshot 2024-08-20 153029.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\503b21f9-03a9-4555-903b-6ee725679d7c_Pipesinplant.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\503b21f9-03a9-4555-903b-6ee725679d7c_Pipesinplant.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\5a8df2ad-7949-47c5-8d53-766c005109cf_Wall.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\5a8df2ad-7949-47c5-8d53-766c005109cf_Wall.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\5b702239-3498-4684-bde7-8692bfecf017.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\5b702239-3498-4684-bde7-8692bfecf017.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\5debb306-2784-4700-998c-413a3aeb27ac_Wall.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\5debb306-2784-4700-998c-413a3aeb27ac_Wall.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\6363273e-7286-4afe-8cb0-1dff3aa331ea_Wall.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\6363273e-7286-4afe-8cb0-1dff3aa331ea_Wall.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\64376b20-e8bb-473e-9dbf-b1f178b022cb_Wall.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\64376b20-e8bb-473e-9dbf-b1f178b022cb_Wall.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\6593957d-4709-4eb1-af9c-fcd12020f82f_Screenshot (1).png",
+      "PackagePath": "staticwebassets\\images\\sites\\6593957d-4709-4eb1-af9c-fcd12020f82f_Screenshot (1).png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\691be0cb-a646-4299-902b-9b21a5986df3_profilepic4.webp",
+      "PackagePath": "staticwebassets\\images\\sites\\691be0cb-a646-4299-902b-9b21a5986df3_profilepic4.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\6c8a3af7-fa3b-4cdc-8f3a-e8fe4a491a8b_Wall.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\6c8a3af7-fa3b-4cdc-8f3a-e8fe4a491a8b_Wall.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\73e36c67-c739-4f71-9f2c-fc9e4da7feb5_Wall.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\73e36c67-c739-4f71-9f2c-fc9e4da7feb5_Wall.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\79f98e16-ebaa-49c1-a867-01c254166c34_Pipesinplant.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\79f98e16-ebaa-49c1-a867-01c254166c34_Pipesinplant.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\7a4ed0d1-5949-4958-a18c-95e7114bc113_Wall.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\7a4ed0d1-5949-4958-a18c-95e7114bc113_Wall.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\7f8c006e-7d2a-4c18-8a8f-3f28833e3f23_Pipesinplant.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\7f8c006e-7d2a-4c18-8a8f-3f28833e3f23_Pipesinplant.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\8006d73d-cb85-41a5-b3a8-2f0fb7a9621c_Wall.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\8006d73d-cb85-41a5-b3a8-2f0fb7a9621c_Wall.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\833018ad-8422-4b84-91bf-4feb55f79722_Pipesinplant.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\833018ad-8422-4b84-91bf-4feb55f79722_Pipesinplant.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\834a227d-a966-4b7f-8920-16cc33b18081_prehladImageSite.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\834a227d-a966-4b7f-8920-16cc33b18081_prehladImageSite.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\8778edd1-262c-4ace-9a21-c4b4ab22fb50_Wall.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\8778edd1-262c-4ace-9a21-c4b4ab22fb50_Wall.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\8c2b5239-ec29-4097-9f83-c8dfabd7be58_Screenshot 2024-08-20 153029.png",
+      "PackagePath": "staticwebassets\\images\\sites\\8c2b5239-ec29-4097-9f83-c8dfabd7be58_Screenshot 2024-08-20 153029.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\8d732cbd-5344-44cc-a900-d7b9799a89bc_Screenshot (1).png",
+      "PackagePath": "staticwebassets\\images\\sites\\8d732cbd-5344-44cc-a900-d7b9799a89bc_Screenshot (1).png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\92de66ef-57fd-4b72-81b9-9ad781d027f0.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\92de66ef-57fd-4b72-81b9-9ad781d027f0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\9c133054-7a19-4eea-ad37-39186e47d040_Screenshot 2024-10-10 103743.png",
+      "PackagePath": "staticwebassets\\images\\sites\\9c133054-7a19-4eea-ad37-39186e47d040_Screenshot 2024-10-10 103743.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\a1cf81b9-d72d-4a1a-9a71-b8c1eb1457fb_Wall.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\a1cf81b9-d72d-4a1a-9a71-b8c1eb1457fb_Wall.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\a20b4285-2c91-454d-8038-0f099fc94fb5_Packages.net.png",
+      "PackagePath": "staticwebassets\\images\\sites\\a20b4285-2c91-454d-8038-0f099fc94fb5_Packages.net.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\a35effab-7bfe-4fd4-8890-34a146160d8b_Wall.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\a35effab-7bfe-4fd4-8890-34a146160d8b_Wall.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\a3aec467-9c5c-46e9-ac88-9caa09661d36_Wall.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\a3aec467-9c5c-46e9-ac88-9caa09661d36_Wall.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\a57181ad-2fe9-41bf-9fcd-6d07e1a30b39_Pipesinplant.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\a57181ad-2fe9-41bf-9fcd-6d07e1a30b39_Pipesinplant.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\a6737cc1-9b2c-43f6-9557-61479cac5879_Pipesinplant.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\a6737cc1-9b2c-43f6-9557-61479cac5879_Pipesinplant.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\a70843c8-2e13-4a7f-9813-91a24763c424.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\a70843c8-2e13-4a7f-9813-91a24763c424.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\a73e336a-8f2a-4b3f-becf-0dbfbf4777f4_Screenshot (2).png",
+      "PackagePath": "staticwebassets\\images\\sites\\a73e336a-8f2a-4b3f-becf-0dbfbf4777f4_Screenshot (2).png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\ab1c740b-8aa1-4551-a207-57270e2f2af5_walldamage.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\ab1c740b-8aa1-4551-a207-57270e2f2af5_walldamage.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\b5a3c735-d5cd-404b-ab7e-0ab4a3ed40d0_Screenshot (2).png",
+      "PackagePath": "staticwebassets\\images\\sites\\b5a3c735-d5cd-404b-ab7e-0ab4a3ed40d0_Screenshot (2).png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\ba920c9d-fadb-4446-b39a-9e9648703191_Wall.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\ba920c9d-fadb-4446-b39a-9e9648703191_Wall.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\c1a41e0a-ef3e-480a-9055-141fd8887c9f_Pipesinplant.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\c1a41e0a-ef3e-480a-9055-141fd8887c9f_Pipesinplant.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\c226e9be-1a20-453d-b52e-1ab14489902e_walldamage.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\c226e9be-1a20-453d-b52e-1ab14489902e_walldamage.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\c3c703f5-da2a-4659-a218-2377f500ea5a_Screenshot (1).png",
+      "PackagePath": "staticwebassets\\images\\sites\\c3c703f5-da2a-4659-a218-2377f500ea5a_Screenshot (1).png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\cd8a4010-a191-4286-af9e-ea81af8a4652_Pipesinplant.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\cd8a4010-a191-4286-af9e-ea81af8a4652_Pipesinplant.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\cfe0274a-73b9-4470-952f-6b679a717650_Wall.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\cfe0274a-73b9-4470-952f-6b679a717650_Wall.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\d1074cd5-2f02-4ba0-a0e7-2bd219e44427_Wall.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\d1074cd5-2f02-4ba0-a0e7-2bd219e44427_Wall.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\d3e95286-da57-4531-ab6d-98a5d78668ca_WallImagedamage.htm",
+      "PackagePath": "staticwebassets\\images\\sites\\d3e95286-da57-4531-ab6d-98a5d78668ca_WallImagedamage.htm"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\dc554d57-4136-484b-9357-ad9f3dfa8100_Wall.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\dc554d57-4136-484b-9357-ad9f3dfa8100_Wall.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\e2d4a687-f167-42fb-b9f3-d543bbf8d49c.png",
+      "PackagePath": "staticwebassets\\images\\sites\\e2d4a687-f167-42fb-b9f3-d543bbf8d49c.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\e57969fa-4a32-4de7-9dca-89201fb30977_prehladImageSite.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\e57969fa-4a32-4de7-9dca-89201fb30977_prehladImageSite.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\e6ebeb47-2787-4451-b1d7-6623f65e9860_Screenshot (1).png",
+      "PackagePath": "staticwebassets\\images\\sites\\e6ebeb47-2787-4451-b1d7-6623f65e9860_Screenshot (1).png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\e96249cb-832e-4d8d-a214-0641f9a7fcc9_Pipesinplant.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\e96249cb-832e-4d8d-a214-0641f9a7fcc9_Pipesinplant.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\ed13786d-7512-4407-99cc-c1f946b5526c_Wall.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\ed13786d-7512-4407-99cc-c1f946b5526c_Wall.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\ed476658-3e8a-4ee9-87ad-deb7bad72067_Wall.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\ed476658-3e8a-4ee9-87ad-deb7bad72067_Wall.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\effbf1bb-dd73-46f6-bf45-19053049004a.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\effbf1bb-dd73-46f6-bf45-19053049004a.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\f376b785-a109-456a-ba5b-c8d366cef13d_Pipesinplant.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\f376b785-a109-456a-ba5b-c8d366cef13d_Pipesinplant.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\images\\sites\\f53ecd4e-97ad-4516-bd77-511585e6c357_Wall.jpg",
+      "PackagePath": "staticwebassets\\images\\sites\\f53ecd4e-97ad-4516-bd77-511585e6c357_Wall.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\0104c75e-70e9-4aaf-93c7-33a620d68ac9_Profilepic.jpg",
+      "PackagePath": "staticwebassets\\uploads\\0104c75e-70e9-4aaf-93c7-33a620d68ac9_Profilepic.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\010716dc-6ef1-45bc-a04e-e0cfd7f7fe0f.jpg",
+      "PackagePath": "staticwebassets\\uploads\\010716dc-6ef1-45bc-a04e-e0cfd7f7fe0f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\0110a0ba-60d5-4a0b-a893-f79ca44beb31.jpg",
+      "PackagePath": "staticwebassets\\uploads\\0110a0ba-60d5-4a0b-a893-f79ca44beb31.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\037bfffe-4fa0-49fb-9209-916a99335bcc.jpg",
+      "PackagePath": "staticwebassets\\uploads\\037bfffe-4fa0-49fb-9209-916a99335bcc.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\03c1e841-31c4-448f-9228-5f7fe5ed186e_profilepic4.webp",
+      "PackagePath": "staticwebassets\\uploads\\03c1e841-31c4-448f-9228-5f7fe5ed186e_profilepic4.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\03c8da4c-f856-4338-9d6b-deb5437524c7.webp",
+      "PackagePath": "staticwebassets\\uploads\\03c8da4c-f856-4338-9d6b-deb5437524c7.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\04266ff3-ce81-4286-902a-370fbb9a70b2_Screenshot 2024-06-03 060020.png",
+      "PackagePath": "staticwebassets\\uploads\\04266ff3-ce81-4286-902a-370fbb9a70b2_Screenshot 2024-06-03 060020.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\053c553f-d167-4969-a02a-ab6052ad91b3.webp",
+      "PackagePath": "staticwebassets\\uploads\\053c553f-d167-4969-a02a-ab6052ad91b3.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\07b47e59-5705-437a-a2db-464bf920e135.png",
+      "PackagePath": "staticwebassets\\uploads\\07b47e59-5705-437a-a2db-464bf920e135.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\0be818e7-aee5-4f5c-bee1-7b782df636ea_ProfilePicture3.jpg",
+      "PackagePath": "staticwebassets\\uploads\\0be818e7-aee5-4f5c-bee1-7b782df636ea_ProfilePicture3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\0c6c70de-34cf-4779-9930-1c2fa71d5533.jpg",
+      "PackagePath": "staticwebassets\\uploads\\0c6c70de-34cf-4779-9930-1c2fa71d5533.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\0d7181cb-45fc-484b-85dc-3db668fa08bd.png",
+      "PackagePath": "staticwebassets\\uploads\\0d7181cb-45fc-484b-85dc-3db668fa08bd.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\0db14321-dcce-4b99-9eaf-54b6935e263b_profilepic4.webp",
+      "PackagePath": "staticwebassets\\uploads\\0db14321-dcce-4b99-9eaf-54b6935e263b_profilepic4.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\0ee318d3-33cb-4603-9c43-aa187046584a_profilepic4.webp",
+      "PackagePath": "staticwebassets\\uploads\\0ee318d3-33cb-4603-9c43-aa187046584a_profilepic4.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\0ee38ddc-f975-48fd-92e7-c4d138f0027a.webp",
+      "PackagePath": "staticwebassets\\uploads\\0ee38ddc-f975-48fd-92e7-c4d138f0027a.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\0ffaa635-0bd1-45d7-a7f7-39e17ea7c263.png",
+      "PackagePath": "staticwebassets\\uploads\\0ffaa635-0bd1-45d7-a7f7-39e17ea7c263.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\11c7af20-03fc-4f6d-83cf-fbb1f293c60d_Profilepic.jpg",
+      "PackagePath": "staticwebassets\\uploads\\11c7af20-03fc-4f6d-83cf-fbb1f293c60d_Profilepic.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\16f49f76-146c-47af-bd29-d8ca20400d36.webp",
+      "PackagePath": "staticwebassets\\uploads\\16f49f76-146c-47af-bd29-d8ca20400d36.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\1a96f1d8-2690-4bed-a4af-48f8dc09c09d_ProfileImage2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\1a96f1d8-2690-4bed-a4af-48f8dc09c09d_ProfileImage2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\1bd5e9b5-524f-4713-9539-7d6c094f40f6.png",
+      "PackagePath": "staticwebassets\\uploads\\1bd5e9b5-524f-4713-9539-7d6c094f40f6.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\1c143c6d-9a03-401c-83c2-29a2d3468d59.jpg",
+      "PackagePath": "staticwebassets\\uploads\\1c143c6d-9a03-401c-83c2-29a2d3468d59.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\1cce1685-9b41-4bb5-bdd0-0ea4a21b13e7.webp",
+      "PackagePath": "staticwebassets\\uploads\\1cce1685-9b41-4bb5-bdd0-0ea4a21b13e7.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\1cd2bb49-a92b-4bae-a36d-992626eede2c.png",
+      "PackagePath": "staticwebassets\\uploads\\1cd2bb49-a92b-4bae-a36d-992626eede2c.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\1e630bc1-1587-4d59-88db-5096ce689b38_ProfileImage2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\1e630bc1-1587-4d59-88db-5096ce689b38_ProfileImage2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\21424d79-d575-455f-8083-1c22634d65c3.jpg",
+      "PackagePath": "staticwebassets\\uploads\\21424d79-d575-455f-8083-1c22634d65c3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\21934f22-7b2a-420d-94b4-1cbd926f32e1.png",
+      "PackagePath": "staticwebassets\\uploads\\21934f22-7b2a-420d-94b4-1cbd926f32e1.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\25dffe8c-bbd4-45ec-9526-71f0a0844392.jpg",
+      "PackagePath": "staticwebassets\\uploads\\25dffe8c-bbd4-45ec-9526-71f0a0844392.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\263a8309-ea47-4528-9f37-f313953ac8cb_ProfileImage2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\263a8309-ea47-4528-9f37-f313953ac8cb_ProfileImage2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\26818820-0b91-45bc-9ddd-a63fb837a6bb_Cardamage.jpg",
+      "PackagePath": "staticwebassets\\uploads\\26818820-0b91-45bc-9ddd-a63fb837a6bb_Cardamage.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\27255fe8-210e-491e-bd2c-6ea8b8c73231_Profilepic.jpg",
+      "PackagePath": "staticwebassets\\uploads\\27255fe8-210e-491e-bd2c-6ea8b8c73231_Profilepic.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\2774bf85-fcef-4a0c-b141-57322454fc2d_Profilepic.jpg",
+      "PackagePath": "staticwebassets\\uploads\\2774bf85-fcef-4a0c-b141-57322454fc2d_Profilepic.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\299eada9-3b1c-4515-96d3-e80cdd8b26c3_ProfileImage2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\299eada9-3b1c-4515-96d3-e80cdd8b26c3_ProfileImage2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\2c5033e4-a1c5-4649-97a5-8283652e65c1.jpg",
+      "PackagePath": "staticwebassets\\uploads\\2c5033e4-a1c5-4649-97a5-8283652e65c1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\2d334c1a-4fd7-41a2-bc4a-b1a0463773ba.png",
+      "PackagePath": "staticwebassets\\uploads\\2d334c1a-4fd7-41a2-bc4a-b1a0463773ba.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\2e626422-bb3d-46c6-8ce8-8916f2e5df08.jpg",
+      "PackagePath": "staticwebassets\\uploads\\2e626422-bb3d-46c6-8ce8-8916f2e5df08.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\2edeb411-1943-48dd-960c-2b44ef6cd0a4.jpg",
+      "PackagePath": "staticwebassets\\uploads\\2edeb411-1943-48dd-960c-2b44ef6cd0a4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\2f377628-8e84-4928-8716-96e92540d895.png",
+      "PackagePath": "staticwebassets\\uploads\\2f377628-8e84-4928-8716-96e92540d895.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\30e008b4-7962-4f9f-9daa-d4bdf2164a37.png",
+      "PackagePath": "staticwebassets\\uploads\\30e008b4-7962-4f9f-9daa-d4bdf2164a37.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\3143560d-a113-4441-865d-8746bc49d343_profilepic4.webp",
+      "PackagePath": "staticwebassets\\uploads\\3143560d-a113-4441-865d-8746bc49d343_profilepic4.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\31f019d4-e6b6-48a4-82ab-a2b24385abe9.png",
+      "PackagePath": "staticwebassets\\uploads\\31f019d4-e6b6-48a4-82ab-a2b24385abe9.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\32a0d56a-1f7f-4d15-bfba-e40f6b558d30_Screenshot 2024-09-27 110845.png",
+      "PackagePath": "staticwebassets\\uploads\\32a0d56a-1f7f-4d15-bfba-e40f6b558d30_Screenshot 2024-09-27 110845.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\356053c0-c4df-4dde-a88b-625d6a9f59df.webp",
+      "PackagePath": "staticwebassets\\uploads\\356053c0-c4df-4dde-a88b-625d6a9f59df.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\3561783b-92bd-47e3-9bf0-d318e5d6afb7_ProfileImage2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\3561783b-92bd-47e3-9bf0-d318e5d6afb7_ProfileImage2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\36b95e20-745c-42a5-b6a6-afaaa99915ec.jpg",
+      "PackagePath": "staticwebassets\\uploads\\36b95e20-745c-42a5-b6a6-afaaa99915ec.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\37ca1064-f6dc-4c2e-98b0-b2bee1e05d65.webp",
+      "PackagePath": "staticwebassets\\uploads\\37ca1064-f6dc-4c2e-98b0-b2bee1e05d65.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\38a20648-26d2-4af3-87d0-83f9a54928b5.jpg",
+      "PackagePath": "staticwebassets\\uploads\\38a20648-26d2-4af3-87d0-83f9a54928b5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\3ae5a325-9a72-46fe-b2be-d39e3c7411f4_profilepic4.webp",
+      "PackagePath": "staticwebassets\\uploads\\3ae5a325-9a72-46fe-b2be-d39e3c7411f4_profilepic4.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\3b57de20-7c81-4583-8d46-04b2b4c7d2d1.png",
+      "PackagePath": "staticwebassets\\uploads\\3b57de20-7c81-4583-8d46-04b2b4c7d2d1.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\3e59450a-761f-49cb-89fb-648fc4c2b596.png",
+      "PackagePath": "staticwebassets\\uploads\\3e59450a-761f-49cb-89fb-648fc4c2b596.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\3f4dd5ca-eb2c-4a06-a51c-77452a11d006.jpg",
+      "PackagePath": "staticwebassets\\uploads\\3f4dd5ca-eb2c-4a06-a51c-77452a11d006.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\3f96aaee-db77-446b-89ba-34442664c93c.png",
+      "PackagePath": "staticwebassets\\uploads\\3f96aaee-db77-446b-89ba-34442664c93c.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\4143c860-c6f0-4631-9bc9-2bab85efb4bc.png",
+      "PackagePath": "staticwebassets\\uploads\\4143c860-c6f0-4631-9bc9-2bab85efb4bc.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\41bd5847-65da-4561-96b5-f6c52df2698b.jpg",
+      "PackagePath": "staticwebassets\\uploads\\41bd5847-65da-4561-96b5-f6c52df2698b.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\478521ec-04f6-4bbe-bc3a-309c628a5e9e.jpg",
+      "PackagePath": "staticwebassets\\uploads\\478521ec-04f6-4bbe-bc3a-309c628a5e9e.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\4826f06f-5c01-443b-b2f7-8bdfaf3a618f_profilepic4.webp",
+      "PackagePath": "staticwebassets\\uploads\\4826f06f-5c01-443b-b2f7-8bdfaf3a618f_profilepic4.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\497b6814-a5ee-4f18-acea-f6413a3caf26_Screenshot 2024-09-27 110845.png",
+      "PackagePath": "staticwebassets\\uploads\\497b6814-a5ee-4f18-acea-f6413a3caf26_Screenshot 2024-09-27 110845.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\4ae391ca-5c7e-410d-b230-760984cb75c2_Screenshot 2024-09-27 110845.png",
+      "PackagePath": "staticwebassets\\uploads\\4ae391ca-5c7e-410d-b230-760984cb75c2_Screenshot 2024-09-27 110845.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\4be8c131-3a93-424e-b29b-5431bb7561ed.png",
+      "PackagePath": "staticwebassets\\uploads\\4be8c131-3a93-424e-b29b-5431bb7561ed.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\4f10ec1b-8778-4f10-8daa-5a931b49c201_ProfilePicture3.jpg",
+      "PackagePath": "staticwebassets\\uploads\\4f10ec1b-8778-4f10-8daa-5a931b49c201_ProfilePicture3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\4f8d732f-3c03-4f7c-9eee-aa2382303f29.png",
+      "PackagePath": "staticwebassets\\uploads\\4f8d732f-3c03-4f7c-9eee-aa2382303f29.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\513f0ab0-fcd2-4d24-ba75-cb9b2de5591a.webp",
+      "PackagePath": "staticwebassets\\uploads\\513f0ab0-fcd2-4d24-ba75-cb9b2de5591a.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\5282cad0-1a95-4f04-a1df-18d1fcbc2baf_Profilepic.jpg",
+      "PackagePath": "staticwebassets\\uploads\\5282cad0-1a95-4f04-a1df-18d1fcbc2baf_Profilepic.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\52afc32c-90d5-4dcb-a04c-61bbf71f1843.webp",
+      "PackagePath": "staticwebassets\\uploads\\52afc32c-90d5-4dcb-a04c-61bbf71f1843.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\52ecae7c-a949-4601-8e78-89e97e70e2c7.png",
+      "PackagePath": "staticwebassets\\uploads\\52ecae7c-a949-4601-8e78-89e97e70e2c7.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\53181471-64b9-41ac-a6ab-940a1cfef06b_ProfilePicture3.jpg",
+      "PackagePath": "staticwebassets\\uploads\\53181471-64b9-41ac-a6ab-940a1cfef06b_ProfilePicture3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\55e7f6de-e0a5-458b-b919-d3c9e6de45da.jpg",
+      "PackagePath": "staticwebassets\\uploads\\55e7f6de-e0a5-458b-b919-d3c9e6de45da.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\57a725de-f3b2-45ee-a346-ca80de7fbd27.jpg",
+      "PackagePath": "staticwebassets\\uploads\\57a725de-f3b2-45ee-a346-ca80de7fbd27.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\5c010f6f-583e-4445-8119-84944d19dd56.jpg",
+      "PackagePath": "staticwebassets\\uploads\\5c010f6f-583e-4445-8119-84944d19dd56.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\5effe142-392e-4dca-ae24-9f16cd862d84_ProfileImage2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\5effe142-392e-4dca-ae24-9f16cd862d84_ProfileImage2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\5f86e55e-8897-4ce6-a7da-c35f6e4e6b4d_ProfileImage2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\5f86e55e-8897-4ce6-a7da-c35f6e4e6b4d_ProfileImage2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\5fb5075e-f48c-4534-a38c-0532d5ca854d.webp",
+      "PackagePath": "staticwebassets\\uploads\\5fb5075e-f48c-4534-a38c-0532d5ca854d.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\6058bf52-56ad-4231-a36b-a777812746e5.png",
+      "PackagePath": "staticwebassets\\uploads\\6058bf52-56ad-4231-a36b-a777812746e5.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\60840d75-451f-4c1e-92a5-05c194b88351_Screenshot 2024-09-27 110845.png",
+      "PackagePath": "staticwebassets\\uploads\\60840d75-451f-4c1e-92a5-05c194b88351_Screenshot 2024-09-27 110845.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\61c1f6d6-b4bd-47bd-8614-c32130f494bd.webp",
+      "PackagePath": "staticwebassets\\uploads\\61c1f6d6-b4bd-47bd-8614-c32130f494bd.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\61e3420d-c5c1-436a-8ecf-f783b51753b0_Profilepic.jpg",
+      "PackagePath": "staticwebassets\\uploads\\61e3420d-c5c1-436a-8ecf-f783b51753b0_Profilepic.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\62bfd346-58f9-4c08-9fa0-ef86d2f8eee6.webp",
+      "PackagePath": "staticwebassets\\uploads\\62bfd346-58f9-4c08-9fa0-ef86d2f8eee6.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\6309947a-e949-414c-be93-fcd73aedb582.jpg",
+      "PackagePath": "staticwebassets\\uploads\\6309947a-e949-414c-be93-fcd73aedb582.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\636c6884-2948-48fb-bde4-9aec800a7228.jpg",
+      "PackagePath": "staticwebassets\\uploads\\636c6884-2948-48fb-bde4-9aec800a7228.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\6500554e-bcc0-4fcb-9750-0c10fece7141.png",
+      "PackagePath": "staticwebassets\\uploads\\6500554e-bcc0-4fcb-9750-0c10fece7141.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\657d3987-ebce-4205-87d9-9dfb7a989140.png",
+      "PackagePath": "staticwebassets\\uploads\\657d3987-ebce-4205-87d9-9dfb7a989140.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\658a349f-2fe1-4d0e-9eba-dc7c81ddfe95.jpg",
+      "PackagePath": "staticwebassets\\uploads\\658a349f-2fe1-4d0e-9eba-dc7c81ddfe95.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\67939826-c735-4a9f-b83e-839577468d55_profilepic4.webp",
+      "PackagePath": "staticwebassets\\uploads\\67939826-c735-4a9f-b83e-839577468d55_profilepic4.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\681ef9ee-33d1-42b4-ada8-7f51d9e9dc11.webp",
+      "PackagePath": "staticwebassets\\uploads\\681ef9ee-33d1-42b4-ada8-7f51d9e9dc11.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\68b96a5e-ae0a-475c-9e2a-d84042272b1f.jpg",
+      "PackagePath": "staticwebassets\\uploads\\68b96a5e-ae0a-475c-9e2a-d84042272b1f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\68c1cb0b-241f-445f-8637-35ad2adfceac_Screenshot 2024-10-04 180230.png",
+      "PackagePath": "staticwebassets\\uploads\\68c1cb0b-241f-445f-8637-35ad2adfceac_Screenshot 2024-10-04 180230.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\693998a1-44a1-4a0d-a7eb-75e93235b4b7.jpg",
+      "PackagePath": "staticwebassets\\uploads\\693998a1-44a1-4a0d-a7eb-75e93235b4b7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\6afa50e9-d569-4f28-b8b1-fa05e7be9520_ProfileImage2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\6afa50e9-d569-4f28-b8b1-fa05e7be9520_ProfileImage2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\6d71356e-68d2-4f8e-9d5c-39bbb02458a3_Screenshot 2024-09-27 110845.png",
+      "PackagePath": "staticwebassets\\uploads\\6d71356e-68d2-4f8e-9d5c-39bbb02458a3_Screenshot 2024-09-27 110845.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\6e77d0a2-75a9-46c0-b689-00358101f0bd.jpg",
+      "PackagePath": "staticwebassets\\uploads\\6e77d0a2-75a9-46c0-b689-00358101f0bd.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\6e7f502c-3d40-49dd-b2e6-4353361e6330.jpg",
+      "PackagePath": "staticwebassets\\uploads\\6e7f502c-3d40-49dd-b2e6-4353361e6330.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\6f9d1503-6514-4a3b-95b5-98882570e820_ProfilePicture3.jpg",
+      "PackagePath": "staticwebassets\\uploads\\6f9d1503-6514-4a3b-95b5-98882570e820_ProfilePicture3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\7017f19f-82a2-48c0-9eac-22e038a8bd90.jpg",
+      "PackagePath": "staticwebassets\\uploads\\7017f19f-82a2-48c0-9eac-22e038a8bd90.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\71ae2a7d-eebd-4620-b521-7529ec491a0f.png",
+      "PackagePath": "staticwebassets\\uploads\\71ae2a7d-eebd-4620-b521-7529ec491a0f.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\7220ec93-01b9-4321-a0a2-84b7f0c00a96_ProfileImage2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\7220ec93-01b9-4321-a0a2-84b7f0c00a96_ProfileImage2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\7351e39f-8563-40eb-8df0-c7a9e432ea38.png",
+      "PackagePath": "staticwebassets\\uploads\\7351e39f-8563-40eb-8df0-c7a9e432ea38.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\73fa98f2-963b-4578-b1e6-f0618d92f198.png",
+      "PackagePath": "staticwebassets\\uploads\\73fa98f2-963b-4578-b1e6-f0618d92f198.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\7441aebc-2dc7-4bfa-8a60-af7df1e9888e.png",
+      "PackagePath": "staticwebassets\\uploads\\7441aebc-2dc7-4bfa-8a60-af7df1e9888e.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\748e2f54-a05e-432c-bb9a-902710cfa9a5.png",
+      "PackagePath": "staticwebassets\\uploads\\748e2f54-a05e-432c-bb9a-902710cfa9a5.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\74a341c5-3a19-4f4d-a375-1f4b5c6fce4b.jpg",
+      "PackagePath": "staticwebassets\\uploads\\74a341c5-3a19-4f4d-a375-1f4b5c6fce4b.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\75f64fd2-1499-4352-92e3-ff31ee50e603_ProfilePicture3.jpg",
+      "PackagePath": "staticwebassets\\uploads\\75f64fd2-1499-4352-92e3-ff31ee50e603_ProfilePicture3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\76d8c3b2-650b-4003-8716-bbf454a0785d.png",
+      "PackagePath": "staticwebassets\\uploads\\76d8c3b2-650b-4003-8716-bbf454a0785d.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\7a38a205-cd84-4f6e-ac05-7d4b2f9a3de8.png",
+      "PackagePath": "staticwebassets\\uploads\\7a38a205-cd84-4f6e-ac05-7d4b2f9a3de8.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\7a789685-52f5-433e-805c-b2ad946b972b.webp",
+      "PackagePath": "staticwebassets\\uploads\\7a789685-52f5-433e-805c-b2ad946b972b.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\7be75bac-44db-4227-ab33-2dc067ab9c85_ProfilePicture3.jpg",
+      "PackagePath": "staticwebassets\\uploads\\7be75bac-44db-4227-ab33-2dc067ab9c85_ProfilePicture3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\7c7e8567-8641-4fab-afb9-5a6073275c21.jpg",
+      "PackagePath": "staticwebassets\\uploads\\7c7e8567-8641-4fab-afb9-5a6073275c21.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\7de37a57-29ad-4c31-a3d2-c57d3f23facb_Screenshot 2024-08-20 153029.png",
+      "PackagePath": "staticwebassets\\uploads\\7de37a57-29ad-4c31-a3d2-c57d3f23facb_Screenshot 2024-08-20 153029.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\7deadc81-d0d8-440e-8d17-698a2a9dee04_Profilepic.jpg",
+      "PackagePath": "staticwebassets\\uploads\\7deadc81-d0d8-440e-8d17-698a2a9dee04_Profilepic.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\7fbc4d39-6819-49ab-9f82-e658b941674f.png",
+      "PackagePath": "staticwebassets\\uploads\\7fbc4d39-6819-49ab-9f82-e658b941674f.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\82b306f2-5727-4df0-9f06-cec99aa84cb7_ProfileImage2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\82b306f2-5727-4df0-9f06-cec99aa84cb7_ProfileImage2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\8472fc6c-e4c3-454b-aefd-ed369128ab09.png",
+      "PackagePath": "staticwebassets\\uploads\\8472fc6c-e4c3-454b-aefd-ed369128ab09.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\84a02d83-5f0b-48b0-a32a-3264793c6c32_profilepic4.webp",
+      "PackagePath": "staticwebassets\\uploads\\84a02d83-5f0b-48b0-a32a-3264793c6c32_profilepic4.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\87733fb6-0dcc-4007-89ac-5c72a7fe5da7_profilepic4.webp",
+      "PackagePath": "staticwebassets\\uploads\\87733fb6-0dcc-4007-89ac-5c72a7fe5da7_profilepic4.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\8a2a3cc5-f658-4527-af50-41dd6b9993f7_profilepic4.webp",
+      "PackagePath": "staticwebassets\\uploads\\8a2a3cc5-f658-4527-af50-41dd6b9993f7_profilepic4.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\8c494227-6aa1-4f45-b3ee-f271c2a4eadd.jpg",
+      "PackagePath": "staticwebassets\\uploads\\8c494227-6aa1-4f45-b3ee-f271c2a4eadd.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\8ec6d230-8c43-42cb-b8be-7a5e998eda17.jpg",
+      "PackagePath": "staticwebassets\\uploads\\8ec6d230-8c43-42cb-b8be-7a5e998eda17.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\8f6f4276-8db0-4391-b57c-3aee70cde208_Screenshot 2024-09-27 110845.png",
+      "PackagePath": "staticwebassets\\uploads\\8f6f4276-8db0-4391-b57c-3aee70cde208_Screenshot 2024-09-27 110845.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\8f6f7478-e34f-4608-8c90-521f57d39a8e.jpg",
+      "PackagePath": "staticwebassets\\uploads\\8f6f7478-e34f-4608-8c90-521f57d39a8e.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\90702769-ced0-4f51-a9d9-849f608bb9ef_Screenshot 2024-09-27 110845.png",
+      "PackagePath": "staticwebassets\\uploads\\90702769-ced0-4f51-a9d9-849f608bb9ef_Screenshot 2024-09-27 110845.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\91cf44df-2e91-4340-a843-cd172a867e77.jpg",
+      "PackagePath": "staticwebassets\\uploads\\91cf44df-2e91-4340-a843-cd172a867e77.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\93ba1723-7014-474a-90fc-9be7648b41b1.jpg",
+      "PackagePath": "staticwebassets\\uploads\\93ba1723-7014-474a-90fc-9be7648b41b1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\93e6f7c1-1f24-4c69-812b-908f93018373_profilepic4.webp",
+      "PackagePath": "staticwebassets\\uploads\\93e6f7c1-1f24-4c69-812b-908f93018373_profilepic4.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\94d15b9c-655b-400f-a776-6d10359f2218_Screenshot 2024-09-27 110845.png",
+      "PackagePath": "staticwebassets\\uploads\\94d15b9c-655b-400f-a776-6d10359f2218_Screenshot 2024-09-27 110845.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\96c17d15-fbf1-4d29-979e-7a3546f18695_profilepic4.webp",
+      "PackagePath": "staticwebassets\\uploads\\96c17d15-fbf1-4d29-979e-7a3546f18695_profilepic4.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\98d43955-fc2e-4836-8af8-2242e16245b1_Wall.jpg",
+      "PackagePath": "staticwebassets\\uploads\\98d43955-fc2e-4836-8af8-2242e16245b1_Wall.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\9b2e4731-39ab-4545-9918-84534a99bd6c_ProfileImage2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\9b2e4731-39ab-4545-9918-84534a99bd6c_ProfileImage2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\9e2f4977-df74-4f7e-bed0-5d15efa46a8c.webp",
+      "PackagePath": "staticwebassets\\uploads\\9e2f4977-df74-4f7e-bed0-5d15efa46a8c.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\9f5806d9-750d-462f-8c84-cb5621113948_Profilepic.jpg",
+      "PackagePath": "staticwebassets\\uploads\\9f5806d9-750d-462f-8c84-cb5621113948_Profilepic.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\a109f31f-3815-4eda-8a8b-cfadb085a5a2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\a109f31f-3815-4eda-8a8b-cfadb085a5a2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\a115c598-696d-4480-b8c5-2d15ae31e0b9.webp",
+      "PackagePath": "staticwebassets\\uploads\\a115c598-696d-4480-b8c5-2d15ae31e0b9.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\a142cf1e-69c7-49a6-994a-f42b9ff4cf1f.jpg",
+      "PackagePath": "staticwebassets\\uploads\\a142cf1e-69c7-49a6-994a-f42b9ff4cf1f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\a1805e62-ba70-42d6-a14a-2f7630aca644.jpg",
+      "PackagePath": "staticwebassets\\uploads\\a1805e62-ba70-42d6-a14a-2f7630aca644.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\a7168668-936c-4200-a2a5-5b74b49c270b.png",
+      "PackagePath": "staticwebassets\\uploads\\a7168668-936c-4200-a2a5-5b74b49c270b.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\a826dd42-8764-41f9-8666-f2715afea6b2.webp",
+      "PackagePath": "staticwebassets\\uploads\\a826dd42-8764-41f9-8666-f2715afea6b2.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\a891981b-c1fe-4d8f-ba96-e47e0c5c15cb_profilepic4.webp",
+      "PackagePath": "staticwebassets\\uploads\\a891981b-c1fe-4d8f-ba96-e47e0c5c15cb_profilepic4.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\a938a645-9022-4349-b592-a6a16f88a5f5.jpg",
+      "PackagePath": "staticwebassets\\uploads\\a938a645-9022-4349-b592-a6a16f88a5f5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\aae1379d-7409-4520-a2b0-83c6882679fd.jpg",
+      "PackagePath": "staticwebassets\\uploads\\aae1379d-7409-4520-a2b0-83c6882679fd.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\ab339c57-c53f-408f-afee-8fa25cb068a0.webp",
+      "PackagePath": "staticwebassets\\uploads\\ab339c57-c53f-408f-afee-8fa25cb068a0.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\aebf031d-efc2-432b-80bd-28845571809d.png",
+      "PackagePath": "staticwebassets\\uploads\\aebf031d-efc2-432b-80bd-28845571809d.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\b0f8e90e-9749-4797-864b-5e4b7cabf21b.jpg",
+      "PackagePath": "staticwebassets\\uploads\\b0f8e90e-9749-4797-864b-5e4b7cabf21b.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\b11b28c1-33f4-42f4-a398-82483c30d551.png",
+      "PackagePath": "staticwebassets\\uploads\\b11b28c1-33f4-42f4-a398-82483c30d551.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\b1bbc682-fd59-4464-a0ca-b9aac1ad1663_Wall.jpg",
+      "PackagePath": "staticwebassets\\uploads\\b1bbc682-fd59-4464-a0ca-b9aac1ad1663_Wall.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\b2bfff7a-6a42-433a-95db-74d1f6bd80ee_Screenshot 2024-09-27 110845.png",
+      "PackagePath": "staticwebassets\\uploads\\b2bfff7a-6a42-433a-95db-74d1f6bd80ee_Screenshot 2024-09-27 110845.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\b2c9f3de-b297-4ba0-92b9-8b6f31bddeaf.jpg",
+      "PackagePath": "staticwebassets\\uploads\\b2c9f3de-b297-4ba0-92b9-8b6f31bddeaf.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\b49ccaa3-302e-42b4-ab30-6874f26a3b6a.png",
+      "PackagePath": "staticwebassets\\uploads\\b49ccaa3-302e-42b4-ab30-6874f26a3b6a.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\b6a7f567-b4cd-4c03-b003-9792dfaf5256_profilepic4.webp",
+      "PackagePath": "staticwebassets\\uploads\\b6a7f567-b4cd-4c03-b003-9792dfaf5256_profilepic4.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\b7340d78-808a-4bd5-8fa8-c4a9bfc5d3d0_ProfilePicture3.jpg",
+      "PackagePath": "staticwebassets\\uploads\\b7340d78-808a-4bd5-8fa8-c4a9bfc5d3d0_ProfilePicture3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\b91f2c08-40a9-46d0-95bb-f32fcd722f40_Screenshot 2024-09-27 110845.png",
+      "PackagePath": "staticwebassets\\uploads\\b91f2c08-40a9-46d0-95bb-f32fcd722f40_Screenshot 2024-09-27 110845.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\bb1c2825-ad6a-4d1f-a0b9-2aa1da0b1404.png",
+      "PackagePath": "staticwebassets\\uploads\\bb1c2825-ad6a-4d1f-a0b9-2aa1da0b1404.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\bba1738a-38c2-46ad-be70-c4ef1dc86fb0_profilepic4.webp",
+      "PackagePath": "staticwebassets\\uploads\\bba1738a-38c2-46ad-be70-c4ef1dc86fb0_profilepic4.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\bc5d5f1e-0554-4a4f-991c-5a6fed434b25.png",
+      "PackagePath": "staticwebassets\\uploads\\bc5d5f1e-0554-4a4f-991c-5a6fed434b25.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\bd38d72a-f7b5-4215-8165-e0f1f17370f1_ProfileImage2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\bd38d72a-f7b5-4215-8165-e0f1f17370f1_ProfileImage2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\bfe23bf3-ffc4-46a2-a541-3b6b8773e69b_Screenshot 2024-10-04 180230.png",
+      "PackagePath": "staticwebassets\\uploads\\bfe23bf3-ffc4-46a2-a541-3b6b8773e69b_Screenshot 2024-10-04 180230.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\c115527e-0e8f-4e14-8773-af85d42c7a4b.png",
+      "PackagePath": "staticwebassets\\uploads\\c115527e-0e8f-4e14-8773-af85d42c7a4b.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\c1cdf713-c6b1-470f-9457-c2cbebcd3609.png",
+      "PackagePath": "staticwebassets\\uploads\\c1cdf713-c6b1-470f-9457-c2cbebcd3609.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\c1e822b7-e8c2-44b8-8142-7bea786512f3.webp",
+      "PackagePath": "staticwebassets\\uploads\\c1e822b7-e8c2-44b8-8142-7bea786512f3.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\c2a3580d-7b1a-4330-85fb-c8366bef8f7e.webp",
+      "PackagePath": "staticwebassets\\uploads\\c2a3580d-7b1a-4330-85fb-c8366bef8f7e.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\c32cee30-9300-416f-9c3b-a9b194bfd4f4.webp",
+      "PackagePath": "staticwebassets\\uploads\\c32cee30-9300-416f-9c3b-a9b194bfd4f4.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\c34bead6-3d1f-4d3c-b4e0-8ef040631889.png",
+      "PackagePath": "staticwebassets\\uploads\\c34bead6-3d1f-4d3c-b4e0-8ef040631889.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\c39c2917-bb87-4d6e-9650-72c3191698d9.jpg",
+      "PackagePath": "staticwebassets\\uploads\\c39c2917-bb87-4d6e-9650-72c3191698d9.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\c4bf6688-87c4-47e5-9f26-65576006c821_Screenshot 2024-09-27 110845.png",
+      "PackagePath": "staticwebassets\\uploads\\c4bf6688-87c4-47e5-9f26-65576006c821_Screenshot 2024-09-27 110845.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\c57d968b-ae54-446a-8dcd-0f9a72a0fbc7_profilepic4.webp",
+      "PackagePath": "staticwebassets\\uploads\\c57d968b-ae54-446a-8dcd-0f9a72a0fbc7_profilepic4.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\c58fbcae-c4fa-4e9f-8d1a-309c2310d845.png",
+      "PackagePath": "staticwebassets\\uploads\\c58fbcae-c4fa-4e9f-8d1a-309c2310d845.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\c8c923d0-7762-4249-b76a-c87771a833e7_Screenshot 2024-09-27 110845.png",
+      "PackagePath": "staticwebassets\\uploads\\c8c923d0-7762-4249-b76a-c87771a833e7_Screenshot 2024-09-27 110845.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\c9cc3b26-648a-4434-a9b6-904ebc9df6e7_Screenshot 2024-09-27 110845.png",
+      "PackagePath": "staticwebassets\\uploads\\c9cc3b26-648a-4434-a9b6-904ebc9df6e7_Screenshot 2024-09-27 110845.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\cab2d8f7-2237-487e-874f-97fcf8f292c7.jpg",
+      "PackagePath": "staticwebassets\\uploads\\cab2d8f7-2237-487e-874f-97fcf8f292c7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\caf25e41-b4bd-4901-a3b3-2c7e30ee837b_ProfileImage2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\caf25e41-b4bd-4901-a3b3-2c7e30ee837b_ProfileImage2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\cf6d61d3-fc80-4952-9166-c9656e453295_profilepic4.webp",
+      "PackagePath": "staticwebassets\\uploads\\cf6d61d3-fc80-4952-9166-c9656e453295_profilepic4.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\d154faa5-5a38-43ef-94f8-715e34367cd6.png",
+      "PackagePath": "staticwebassets\\uploads\\d154faa5-5a38-43ef-94f8-715e34367cd6.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\d262eba7-2aa5-474c-9d8a-d804e7dea5bb.jpg",
+      "PackagePath": "staticwebassets\\uploads\\d262eba7-2aa5-474c-9d8a-d804e7dea5bb.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\d2a137ee-3ac4-48fe-8898-f5c420a1153a_profilepic4.webp",
+      "PackagePath": "staticwebassets\\uploads\\d2a137ee-3ac4-48fe-8898-f5c420a1153a_profilepic4.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\d3df3819-7527-46d3-8692-957d08fe5b79.jpg",
+      "PackagePath": "staticwebassets\\uploads\\d3df3819-7527-46d3-8692-957d08fe5b79.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\d4106889-f1c1-47e3-94f3-f674b3e61de4_ProfilePicture3.jpg",
+      "PackagePath": "staticwebassets\\uploads\\d4106889-f1c1-47e3-94f3-f674b3e61de4_ProfilePicture3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\d51ab3f5-ebc3-4bfb-8011-2b723bb6d46f.png",
+      "PackagePath": "staticwebassets\\uploads\\d51ab3f5-ebc3-4bfb-8011-2b723bb6d46f.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\d5b100f2-22bf-4fb2-b047-84cb5c552cc0.webp",
+      "PackagePath": "staticwebassets\\uploads\\d5b100f2-22bf-4fb2-b047-84cb5c552cc0.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\d5d1de04-fb84-4266-bee1-7956fa00e309_profilepic4.webp",
+      "PackagePath": "staticwebassets\\uploads\\d5d1de04-fb84-4266-bee1-7956fa00e309_profilepic4.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\d6d241c2-b8d0-4b28-82d3-a1d0f09c1507.png",
+      "PackagePath": "staticwebassets\\uploads\\d6d241c2-b8d0-4b28-82d3-a1d0f09c1507.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\d74b11f2-a6a4-478b-90a1-b581a7c9f7c0.jpg",
+      "PackagePath": "staticwebassets\\uploads\\d74b11f2-a6a4-478b-90a1-b581a7c9f7c0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\d85e4c12-5264-490e-900e-367c81699532_ProfilePicture3.jpg",
+      "PackagePath": "staticwebassets\\uploads\\d85e4c12-5264-490e-900e-367c81699532_ProfilePicture3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\d96cb05b-01c9-456c-a551-b59c630afb83_Screenshot 2024-10-04 181042.png",
+      "PackagePath": "staticwebassets\\uploads\\d96cb05b-01c9-456c-a551-b59c630afb83_Screenshot 2024-10-04 181042.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\d995916f-8420-4f1f-baa8-9a790f8dfdc6.webp",
+      "PackagePath": "staticwebassets\\uploads\\d995916f-8420-4f1f-baa8-9a790f8dfdc6.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\db21f2b2-1c67-4741-8423-1d3b5b90f587.png",
+      "PackagePath": "staticwebassets\\uploads\\db21f2b2-1c67-4741-8423-1d3b5b90f587.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\dbf2e131-0f55-4fdb-bf5a-375e590db5f0.jpg",
+      "PackagePath": "staticwebassets\\uploads\\dbf2e131-0f55-4fdb-bf5a-375e590db5f0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\dc8f83f0-4737-43b6-bff5-b19279386116_profilepic4.webp",
+      "PackagePath": "staticwebassets\\uploads\\dc8f83f0-4737-43b6-bff5-b19279386116_profilepic4.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\de0a7268-3789-404f-9e7c-43b082acf735.webp",
+      "PackagePath": "staticwebassets\\uploads\\de0a7268-3789-404f-9e7c-43b082acf735.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\de63767e-9e43-4696-801d-edace0d82f27_ProfileImage2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\de63767e-9e43-4696-801d-edace0d82f27_ProfileImage2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\deba673b-fdc9-421c-be44-c89d2238ae66.webp",
+      "PackagePath": "staticwebassets\\uploads\\deba673b-fdc9-421c-be44-c89d2238ae66.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\df7ca03c-ccd5-4294-985f-bf3143c30aff_profilepic4.webp",
+      "PackagePath": "staticwebassets\\uploads\\df7ca03c-ccd5-4294-985f-bf3143c30aff_profilepic4.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\e39dae9b-2638-47f6-ad4e-c56a1d74002d_ProfileImage2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\e39dae9b-2638-47f6-ad4e-c56a1d74002d_ProfileImage2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\e6deacb8-1ef1-4b46-acac-334a4ed17655_Screenshot 2024-09-27 110845.png",
+      "PackagePath": "staticwebassets\\uploads\\e6deacb8-1ef1-4b46-acac-334a4ed17655_Screenshot 2024-09-27 110845.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\e7550435-46b8-489d-a208-c2b28ff746b4_ProfileImage2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\e7550435-46b8-489d-a208-c2b28ff746b4_ProfileImage2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\e8c6072f-f896-4b87-b3fe-2af94296b028.png",
+      "PackagePath": "staticwebassets\\uploads\\e8c6072f-f896-4b87-b3fe-2af94296b028.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\e9084551-a001-4aef-b957-31d945320abf_Profilepic.jpg",
+      "PackagePath": "staticwebassets\\uploads\\e9084551-a001-4aef-b957-31d945320abf_Profilepic.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\ea312d64-bc2b-4668-b9a5-c158d0ed3790.jpg",
+      "PackagePath": "staticwebassets\\uploads\\ea312d64-bc2b-4668-b9a5-c158d0ed3790.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\eae8c2df-72ca-46ad-b064-98b349c988da_ProfilePicture3.jpg",
+      "PackagePath": "staticwebassets\\uploads\\eae8c2df-72ca-46ad-b064-98b349c988da_ProfilePicture3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\ebfdd9cc-edcd-43ec-bf04-61d35fdf3815.png",
+      "PackagePath": "staticwebassets\\uploads\\ebfdd9cc-edcd-43ec-bf04-61d35fdf3815.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\ed37a85b-17f1-41d8-8845-bd5bcec088ce.jpg",
+      "PackagePath": "staticwebassets\\uploads\\ed37a85b-17f1-41d8-8845-bd5bcec088ce.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\f014380e-6b7e-4eff-b54e-bc734a215145_Screenshot 2024-09-27 110845.png",
+      "PackagePath": "staticwebassets\\uploads\\f014380e-6b7e-4eff-b54e-bc734a215145_Screenshot 2024-09-27 110845.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\f0476cdb-195d-4622-904b-62aef5957f9b.png",
+      "PackagePath": "staticwebassets\\uploads\\f0476cdb-195d-4622-904b-62aef5957f9b.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\f2aabad1-329b-44cf-a44c-612ff707b06d.jpg",
+      "PackagePath": "staticwebassets\\uploads\\f2aabad1-329b-44cf-a44c-612ff707b06d.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\f6e04c0d-0b83-43d0-92f9-681e31f8e4a7.webp",
+      "PackagePath": "staticwebassets\\uploads\\f6e04c0d-0b83-43d0-92f9-681e31f8e4a7.webp"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\f7332557-b900-4991-9434-35f70d378a78.jpg",
+      "PackagePath": "staticwebassets\\uploads\\f7332557-b900-4991-9434-35f70d378a78.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\f83b7b57-ee2c-4f25-ab88-8e13a7d00d69.png",
+      "PackagePath": "staticwebassets\\uploads\\f83b7b57-ee2c-4f25-ab88-8e13a7d00d69.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\fb385373-b780-4538-8441-ded809135a0d.png",
+      "PackagePath": "staticwebassets\\uploads\\fb385373-b780-4538-8441-ded809135a0d.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\fb6b7144-5404-4ce2-aca5-e38d49953641_Profilepic.jpg",
+      "PackagePath": "staticwebassets\\uploads\\fb6b7144-5404-4ce2-aca5-e38d49953641_Profilepic.jpg"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\fca81207-f12d-41ce-9c23-58023b561016.png",
+      "PackagePath": "staticwebassets\\uploads\\fca81207-f12d-41ce-9c23-58023b561016.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\fccdf04a-634f-47ca-af19-4438678ad6ca.png",
+      "PackagePath": "staticwebassets\\uploads\\fccdf04a-634f-47ca-af19-4438678ad6ca.png"
+    },
+    {
+      "Id": "C:\\Users\\verve\\source\\repos\\SiteInspectionManagement11\\wwwroot\\uploads\\fddcfbbc-e140-424a-9bd7-e8cd1b4d1ee4.png",
+      "PackagePath": "staticwebassets\\uploads\\fddcfbbc-e140-424a-9bd7-e8cd1b4d1ee4.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.SiteInspectionManagement11.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.SiteInspectionManagement11.props",
+      "PackagePath": "build\\SiteInspectionManagement11.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.SiteInspectionManagement11.props",
+      "PackagePath": "buildMultiTargeting\\SiteInspectionManagement11.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.SiteInspectionManagement11.props",
+      "PackagePath": "buildTransitive\\SiteInspectionManagement11.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -1,0 +1,146 @@
+﻿@model SiteInspectionManagement11.Dtos.CreateInspectionReportDto
+
+@{
+    ViewData["Title"] = "Submit Inspection Report";
+}
+
+<div class="container mt-5">
+    <div class="bg-light p-4 rounded shadow-sm">
+        <h2 class="text-primary mb-4">
+            <i class="bi bi-clipboard-plus"></i> Submit Inspection Report
+        </h2>
+
+        <form asp-action="CreateInspection" enctype="multipart/form-data" method="post" class="needs-validation" novalidate>
+            @Html.AntiForgeryToken()
+
+            <div class="alert alert-info">
+                <i class="bi bi-info-circle-fill"></i>
+                Please select the assignment and inspector  before creating an inspection report.
+            </div>
+
+          @*      <div class="row mb-3">
+                <div class="col-md-6">
+                    <label asp-for="SiteId" class="form-label fw-semibold"><i class="bi bi-building"></i> Assignment (Site) ID</label>
+                    <input asp-for="SiteId" type="number" class="form-control" placeholder="Enter Site ID" />
+                    <span asp-validation-for="SiteId" class="text-danger small"></span>
+                </div>
+
+                <div class="col-md-6">
+                    <label asp-for="InspectorId" class="form-label fw-semibold"><i class="bi bi-person-badge-fill"></i> Inspector ID</label>
+                    <input asp-for="InspectorId" type="number" class="form-control" placeholder="Enter Inspector ID" />
+                    <span asp-validation-for="InspectorId" class="text-danger small"></span>
+                </div>
+            </div> *@
+
+            <!------------------------------Select Inspector and Select Site--Start-------------->
+
+               <div class="row mb-3">
+                <div class="col-md-6">
+                    <label asp-for="SiteId" class="form-label fw-semibold">
+                        <i class="bi bi-building"></i> Assignment (Site)
+                    </label>
+                    <select asp-for="SiteId" class="form-select" asp-items="Model.Sites">
+                        <option value="">-- Select Site --</option>
+                    </select>
+                    <span asp-validation-for="SiteId" class="text-danger small"></span>
+                </div>             
+                </div>
+              @* 
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <label class="form-label fw-semibold">
+                        <i class="bi bi-person"></i> Inspector
+                    </label>
+                    <input type="text" class="form-control" value="@Model.Inspector" readonly />
+                </div>
+            </div> *@
+
+        
+
+
+            @*      <div class="col-md-6">
+                    <label asp-for="InspectorId" class="form-label fw-semibold">
+                        <i class="bi bi-person-badge-fill"></i> Inspector
+                    </label>
+                    <select asp-for="InspectorId" class="form-select" asp-items="Model.Inspectors">
+                        <option value="">-- Select Inspector --</option>
+                    </select>
+                    <span asp-validation-for="InspectorId" class="text-danger small"></span>
+                </div>
+               </div> *@
+
+    
+
+
+            <!------------------------------Select Inspector and Select Site--End-------------->
+
+            <div class="mb-3">
+                <label asp-for="DamageDescription" class="form-label fw-semibold"><i class="bi bi-tools"></i> Damage Description</label>
+                <textarea asp-for="DamageDescription" class="form-control" rows="3" placeholder="Describe the damage..."></textarea>
+                <span asp-validation-for="DamageDescription" class="text-danger small"></span>
+            </div>
+            <!------------------------------------------Select Criticality start------------------------------------->
+            <div class="mb-3">
+                <label asp-for="Criticality" class="form-label fw-semibold">
+                    <i class="bi bi-exclamation-triangle-fill"></i> Criticality Level
+                </label>
+                @Html.DropDownListFor(model => model.Criticality,
+                         new SelectList(Enum.GetValues(typeof(SiteInspectionManagement11.Enums.CriticalLevel))),
+                         "-- Select Criticality --",
+                         new { @class = "form-select" })
+                @Html.ValidationMessageFor(model => model.Criticality, "", new { @class = "text-danger small" })
+            </div>
+
+            <!------------------------------------------Select Criticality End------------------------------------->
+            <div class="mb-3">
+                <label asp-for="ProposedSolution" class="form-label fw-semibold"><i class="bi bi-lightbulb-fill"></i> Proposed Solution</label>
+                <textarea asp-for="ProposedSolution" class="form-control" rows="3" placeholder="Suggest a solution..."></textarea>
+                <span asp-validation-for="ProposedSolution" class="text-danger small"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Image" class="form-label fw-semibold"><i class="bi bi-image-fill"></i> Upload Image</label>
+                <input asp-for="Image" type="file" class="form-control" accept="image/*" onchange="previewImage(event)" />
+                <span asp-validation-for="Image" class="text-danger small"></span>
+            </div>
+
+            <div class="mb-3">
+                <img id="preview" src="#" style="display:none; max-height: 200px;" class="img-thumbnail mt-2" />
+            </div>
+
+            <div class="d-flex justify-content-end">
+                <button type="submit" class="btn btn-primary">
+                    <i class="bi bi-send-check-fill"></i> Submit Report
+                </button>
+            </div>
+    
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script>
+        function previewImage(event) {
+            const file = event.target.files[0];
+            const preview = document.getElementById('preview');
+
+            if (!file || !file.type.startsWith("image/")) {
+                alert("Please select a valid image file.");
+                event.target.value = "";
+                preview.style.display = "none";
+                return;
+            }
+
+            const reader = new FileReader();
+            reader.onload = function () {
+                preview.src = reader.result;
+                preview.style.display = "block";
+            };
+            reader.readAsDataURL(file);
+        }
+    </script>
+
+  
+
+}
